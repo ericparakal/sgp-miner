@@ -102,9 +102,9 @@ Some documentation and source comments retain development-reference labels from 
 
 ## How to cite
 
-Please cite the software using [`CITATION.cff`](/CITATION.cff) (a machine-readable citation file that platforms such as GitHub and Zenodo can read) and, once published, the Zenodo record: DOI [TO BE FILLED AFTER PUBLICATION]. Suggested form:
+Please cite the software using [`CITATION.cff`](/CITATION.cff) (a machine-readable citation file that platforms such as GitHub and Zenodo can read) and, once published, the Zenodo record: DOI [10.5281/zenodo.25459816](https://doi.org/10.5281/zenodo.25459816). Suggested form:
 
-> Parakal, E. G. (2026). SGP-Miner (version 1.0.0) [Computer software]. DOI [TO BE FILLED AFTER PUBLICATION]
+> Parakal, E. G. (2026). SGP-Miner (version 1.0.0) [Computer software]. DOI [10.5281/zenodo.25459816](https://doi.org/10.5281/zenodo.25459816)
 
 ## Licence
 

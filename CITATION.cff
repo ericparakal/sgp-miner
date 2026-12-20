@@ -11,8 +11,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-2059-1608"
 license: Apache-2.0
 repository-code: "https://github.com/ericparakal/sgp-miner"
-# [TO BE FILLED AFTER PUBLICATION] date-released: "YYYY-MM-DD"
-# [TO BE FILLED AFTER PUBLICATION] doi: "10.5281/zenodo.NUMBER"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25459816"
 abstract: >-
   SGP-Miner is a standalone, domain-independent scientific software instrument
   for frequent graph-pattern mining and Formal Concept Analysis. It combines a
