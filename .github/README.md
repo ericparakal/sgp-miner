@@ -2,7 +2,7 @@
 
 SGP-Miner is a standalone, domain-independent scientific software instrument for frequent graph-pattern mining and Formal Concept Analysis. It combines a C++ computational engine with Python and command-line interfaces to discover recurring graph structures, identify Δ-stable formal concepts and characterize their partial order.
 
-Version 1.0.0 · Licence: Apache-2.0 · Author: Eric George Parakal, independent researcher (ORCID [0000-0002-2059-1608](https://orcid.org/0000-0002-2059-1608))
+Version 1.0.0 · Licence: Apache-2.0 · Author: Eric George Parakal
 
 > The authoritative release is the file `SGP-Miner-1.0.0.zip` attached to the GitHub release, with SHA-256
 > `85f11b5c647e2c747574d19a9d887f8a369d350bcc4c1f48ae83cc440469533b`. The files in this repository are the contents of that ZIP, unchanged, plus the repository-level files `CITATION.cff`, `SECURITY.md` and this page (`.github/README.md`). The package's own `README.md` (in the repository root) is the original and describes the package in more detail.
