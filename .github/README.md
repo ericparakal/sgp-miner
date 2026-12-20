@@ -111,4 +111,4 @@ Copyright (c) 2026 Eric George Parakal. Licensed under the Apache License, Versi
 
 ## Contact
 
-Questions, problems and suggestions: please use GitHub Issues of this repository. Security-related reports: please use GitHub's private vulnerability reporting (Security tab, "Report a vulnerability"); see [`SECURITY.md`](/SECURITY.md). No e-mail address is published. There is no obligation to provide support, maintenance or response times (`docs/DISCLAIMER.md`, `docs/SUPPORT.md`).
+Questions, problems and suggestions: please use GitHub Issues of this repository. Security-related reports: please use GitHub's private vulnerability reporting (Security tab, "Report a vulnerability"); see [`SECURITY.md`](/SECURITY.md). There is no obligation to provide support, maintenance or response times (`docs/DISCLAIMER.md`, `docs/SUPPORT.md`).
