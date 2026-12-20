@@ -11,8 +11,8 @@ Version 1.0.0 · Licence: Apache-2.0 · Author: Eric George Parakal
 
 - Reads a population of simple, undirected, labelled graphs (JSON, or the `.tve` text format). The labels are opaque strings; the tool does not need to know what the graphs represent.
 - Enumerates connected labelled graph patterns that occur in at least a chosen number (or percentage) of the graphs ("support").
-- Keeps the patterns (formal concepts) whose grouping of graphs is Δ-stable at a chosen threshold, and reports the covering relation (the partial order) among them.
-- Writes `patterns.json`, `arcs.json`, `graph_patterns.json` and a `run_record.json` that records what was asked, the settings, and the checksums of the files written.
+- Derives closed formal concepts from those frequent patterns, keeps the concepts whose set of graphs is Δ-stable at a chosen threshold, and reports the covering relation (the partial order) among them. The reported concepts are closed patterns derived from the mined frequent graph patterns; a concept's own support can be lower than the minimum support used for mining, and the pattern cap can raise the requested Δ or stop mining (`docs/MANUAL.md`, `docs/SUPPORT.md`).
+- Writes `patterns.json`, `arcs.json`, `graph_patterns.json` and a `run_record.json` that records what was asked, the settings, and the checksums of the other files written.
 - Offers three independent mining settings: whether single-vertex patterns are mined, which graphs support is counted over, and what happens at an equal-Δ tie at the pattern cap (`--include-single-vertex`, `--support-universe`, `--tie-rule`).
 - Is usable as a command (`sgp-miner`) and as a Python package (`docs/PYTHON_API.md`).
 
@@ -22,7 +22,7 @@ Version 1.0.0 · Licence: Apache-2.0 · Author: Eric George Parakal
 - It has no domain-specific component and needs no third-party Python package and no network access.
 - The C++ header and source are provided only to build the engine; the C++ interface is **not** a supported interface.
 - It trusts its caller. Objects written to deceive it, and deliberate interference with its output folders by your own account, are outside what it protects against (`docs/MANUAL.md` section 8).
-- The prebuilt engine runs on Linux x86-64 with CPython 3.12 only; other setups need a rebuild from `engine/source` (`INSTALL.md`).
+- The prebuilt engine runs on Linux x86-64 with CPython 3.12 only; other setups need a rebuild from `engine/source` (`INSTALL.md`). The command-line program also needs Linux (it reads `/proc` and uses sealed memory); rebuilding the engine does not remove this requirement.
 - It is not independently certified by humans, and it carries no warranty (see "Limitations" and "Licence").
 
 ## Scientific background
@@ -31,7 +31,7 @@ SGP-Miner is a software implementation of established principles in formal conce
 
 ## Installation
 
-Requirements for the bundled engine: Linux x86-64, **CPython 3.12**, glibc 2.38 or later, a C++ runtime providing `GLIBCXX_3.4.31` or later, and zlib (for example Ubuntu 24.04 or later). No Python packages beyond the standard library. See [`INSTALL.md`](/INSTALL.md) for building the engine from source on other systems.
+Requirements for the bundled engine and the command-line program: Linux (the command line reads `/proc` and uses sealed memory), x86-64, **CPython 3.12**, glibc 2.38 or later, a C++ runtime providing `GLIBCXX_3.4.31` or later, and zlib (for example Ubuntu 24.04 or later). No Python packages beyond the standard library. See [`INSTALL.md`](/INSTALL.md) for building the engine from source on other systems.
 
 From the release ZIP (recommended; place the ZIP and its `.sha256` file in the same folder):
 
@@ -93,6 +93,7 @@ The complete list, with severities, is in [`KNOWN_LIMITATIONS.md`](/KNOWN_LIMITA
 - The caller is trusted; a few unusual Python setting objects bypass checks (plain values are not affected).
 - Another program changing a destination at the same moment as a save can interfere in a short window, especially on drives without an exchange operation.
 - Reading from a pipe has no timeout, and calls from several threads at once are not supported.
+- Concurrent runs must use separate parent folders for their output. Two runs saving to the same place can overwrite each other's files or expose partly written output (`RELEASE_NOTES.md`, `KNOWN_LIMITATIONS.md`).
 - Intents and descriptions of concepts are computed over the frequent patterns enumerated with the run's settings (called FREQ in the manual), not over all common subgraphs. This differs from the literature definition only for a retained concept whose extent has fewer than `min_support` graphs; extents, support, Δ and the list of retained concepts are not affected. FREQ is the project's definition, subject to confirmation by the methodology author (`KNOWN_LIMITATIONS.md` section 6a; `docs/MANUAL.md`).
 
 How version 1.0.0 was checked: tool-based qualification with AI-assisted review of the changes. It is **not** a human certification and not a guarantee of the absence of defects (`RELEASE_NOTES.md`, "How this release was checked").
@@ -111,4 +112,4 @@ Copyright (c) 2026 Eric George Parakal. Licensed under the Apache License, Versi
 
 ## Contact
 
-Questions, problems and suggestions: please use GitHub Issues of this repository. Security-related reports: please use GitHub's private vulnerability reporting (Security tab, "Report a vulnerability"); see [`SECURITY.md`](/SECURITY.md). There is no obligation to provide support, maintenance or response times (`docs/DISCLAIMER.md`, `docs/SUPPORT.md`).
+Questions, problems and suggestions: please use GitHub Issues of this repository. Security-related reports: please use GitHub's private vulnerability reporting (Security tab, "Report a vulnerability"); see [`SECURITY.md`](/SECURITY.md). There is no obligation to provide support, maintenance or response times (`docs/DISCLAIMER.md`).

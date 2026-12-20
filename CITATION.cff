@@ -1,7 +1,7 @@
 # CITATION.cff for SGP-Miner 1.0.0 (Citation File Format 1.2.0).
 # The two commented-out lines below are placeholders for values that exist only after publication; they are activated and filled when the values are known.
 cff-version: 1.2.0
-message: "If you use this software, please cite it using the metadata in this file."
+message: "If you use this software, please cite it using the metadata in this file. Questions: GitHub Issues. Security matters: GitHub private vulnerability reporting. No support is promised."
 title: "SGP-Miner"
 version: "1.0.0"
 type: software
