@@ -107,7 +107,7 @@ Please cite the software using [`CITATION.cff`](/CITATION.cff) (a machine-readab
 
 ## Licence
 
-Copyright (c) 2026 Dr. Eric George Parakal. Licensed under the Apache License, Version 2.0; see [`LICENSE`](/LICENSE) and [`NOTICE`](/NOTICE). The software is provided "AS IS", without warranty of any kind; see [`docs/DISCLAIMER.md`](/docs/DISCLAIMER.md) for the disclaimer of warranty, liability, responsibility, compatibility and support. Third-party software that the package uses but does not include is listed in `THIRD_PARTY.md`.
+Copyright (c) 2026 Eric George Parakal. Licensed under the Apache License, Version 2.0; see [`LICENSE`](/LICENSE) and [`NOTICE`](/NOTICE). The software is provided "AS IS", without warranty of any kind; see [`docs/DISCLAIMER.md`](/docs/DISCLAIMER.md) for the disclaimer of warranty, liability, responsibility, compatibility and support. Third-party software that the package uses but does not include is listed in `THIRD_PARTY.md`.
 
 ## Contact
 
