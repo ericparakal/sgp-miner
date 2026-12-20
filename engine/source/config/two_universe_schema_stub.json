@@ -1,0 +1,13 @@
+{
+  "$comment": "Schema-shape example only, not a configuration loader. It shows that the schema does not force physical_transaction_count to equal scientific_universe.object_count: the physical input may contain transactions outside the scientific universe.",
+  "physical_input": {
+    "path": "example.tve",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "physical_transaction_count": 200,
+    "physical_id_range": [0, 199]
+  },
+  "scientific_universe": {
+    "object_count": 199,
+    "scientific_id_range": [0, 198]
+  }
+}

@@ -1,0 +1,14 @@
+# Reviewed reasons for the early exits and skips of the input-shape and range checks (not rechecks of the run).
+# Every one leaves an unreadable or out-of-shape value to a refusal elsewhere (the walk, the reader or the
+# binding); none accepts a value it could not establish. Checked by tests/test_recheck_rules.py (every row must
+# name an existing early exit or skip). Two sites listed by the source audit were fixed instead (see the end).
+# file	function	test	rule	reason
+__init__.py	_check_spellings	type(config) is not dict	D	As _check_ranges: only exact-dict settings are checked here; anything else is refused by the container rule or the binding.
+__init__.py	_check_positions	not _sequence(graphs) or not isinstance(result, dict)	D	Position pre-check on snapshots; a graph list or result of another kind is refused by the snapshot/contract walk. Nothing is accepted here.
+__init__.py	_check_positions	not _sequence(patterns)	D	Patterns that are not a sequence are refused by the walk; there are no extents to position-check.
+__init__.py	_check_positions	not isinstance(pattern, dict)	D	A pattern that is not a dict is refused by the walk with its own text; skipped here only.
+__init__.py	_check_target	selected is None	D	No object selection can be computed from the settings (left to the setting rules, which refuse it); the target-membership text applies only to a selection.
+fca.py	_check_prefix_result	not isinstance(record, dict)	D	fca's version-1.0 prefix rule needs a record; a record of another kind is refused by the request walk (save) or the snapshot (build).
+fca.py	_check_prefix_result	universe is None or objects is None	B	No universe list and no whole objects count: the prefix question does not arise (the first `objects` graphs); unreadable values are refused by the walk.
+# FIXED	__init__.py	_refuse_provenance_values	names is _ABSENT or names is None	FIXED: the `names is None` branch was dead (the walk refuses a None provenance first); the code now exits only on `_ABSENT` (absent provenance).
+# FIXED	__init__.py	_verified	verdict is not _MATCH	FIXED: `_verified` now consumes the read-back verdict through `_require` (rule E); no second consumer remains.

@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+# Copyright 2026 Dr. Eric George Parakal
+# SPDX-License-Identifier: Apache-2.0
+"""SGP Miner — command-line entry point (`sgp-miner`).
+
+The engine is taken from engine/prebuilt/ (CPython
+3.12, Linux x86-64) unless SGP_MINER_ENGINE_DIR names a directory containing an `sgpminer` package built from
+engine/source/ (see INSTALL.md). Before `import sgpminer`, for every use of the command
+(engine_file_check._load_selected_engine): the bundled engine is the one file named in engine/BUNDLED_ENGINE.sha256,
+checked (a regular file inside the package, its SHA-256 against that file) and then loaded by its path, with no search;
+an engine chosen with SGP_MINER_ENGINE_DIR is the first sgpminer/_sgpminer<suffix> entry there, a regular file, checked
+and loaded by its path in the same way (E1). Every run_record.json records how the engine folder was chosen and the SHA-256 of
+the file found at the loaded module's path before mining (engine_artifact); a file replaced after loading can't be
+ruled out.
+"""
+import os
+import sys
+
+sys.dont_write_bytecode = True      # the package directory stays exactly as shipped
+ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "lib"))
+import engine_file_check  # noqa: E402
+
+engine_dir, located = engine_file_check._select_engine_dir(ROOT)    # `located` has no path
+NOT_IMPORTED = ("sgp-miner: the engine could not be imported from the selected engine folder.\n"
+                f"  This Python is {sys.version.split()[0]} on {sys.platform}. The bundled engine needs CPython 3.12 on "
+                "Linux x86-64; otherwise build it from engine/source/ and set SGP_MINER_ENGINE_DIR (INSTALL.md).")
+try:                                                  # before `import sgpminer`: a damaged file gives the digest error
+    engine_file_check._load_selected_engine(ROOT)
+except engine_file_check._EngineFileError as exc:
+    print(f"\nENGINE ERROR\n  {exc}\n\nNothing was mined.", file=sys.stderr)
+    raise SystemExit(2)
+except engine_file_check._EngineLoadError:            # the one fixed refusal: no path and no exception text
+    print(NOT_IMPORTED, file=sys.stderr)
+    raise SystemExit(2)
+sys.path.insert(0, engine_dir)
+try:
+    import sgpminer
+except Exception:                                     # fixed text: no path and no exception text
+    print(NOT_IMPORTED, file=sys.stderr)
+    raise SystemExit(2)
+import cli  # noqa: E402
+
+# The mining settings are options of this one command (see --help).
+# A printing failure gives exit code 1, whatever the exit code would have been (also after the parser's own exit, for
+# --help or --version): the streams are flushed here, and a stream that can't be flushed is not flushed again at exit
+# (where it would turn into another exit code). Nothing is redirected.
+failed = False
+code = 1
+try:
+    code = cli.main(entry_name="sgp-miner", engine_located_by=located)
+except SystemExit as stop:                            # the parser's own exit: its code, unless printing fails
+    code = stop.code
+finally:
+    for name in ("stdout", "stderr"):
+        stream = getattr(sys, name)
+        if stream is None:
+            continue
+        try:
+            stream.flush()
+        except Exception:
+            failed = True
+            setattr(sys, name, None)
+raise SystemExit(1 if failed else code)

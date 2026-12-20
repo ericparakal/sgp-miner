@@ -1,0 +1,40 @@
+{"_about": "Regression inputs for test_check2_regression.py. At most 6 graphs, at most 5 vertices each. Objects are the graph positions 0..n-1.",
+ "CE": {"_about": "Extent {0} has maximal generator {0,1}, not the top record.",
+  "graphs": [
+   {"id": "g1", "vertex_labels": ["A", "A", "A"], "edges": [[0, 1, "x"], [1, 2, "x"]]},
+   {"id": "g2", "vertex_labels": ["A", "A"], "edges": [[0, 1, "x"]]},
+   {"id": "g3", "vertex_labels": ["D", "D"], "edges": [[0, 1, "x"]]}]},
+ "CHAIN": {"_about": "Reported extents {0,1,2} > {0,1} > {0}: {0,1} has maximal generator {0,1,2} (not the top), and its descendant {0} has maximal generator {0,1}, so an error at {0,1} would spread to {0}.",
+  "graphs": [
+   {"id": "g1", "vertex_labels": ["A", "A", "A", "A"], "edges": [[0, 1, "x"], [1, 2, "x"], [2, 3, "x"]]},
+   {"id": "g2", "vertex_labels": ["A", "A", "A"], "edges": [[0, 1, "x"], [1, 2, "x"]]},
+   {"id": "g3", "vertex_labels": ["A", "A"], "edges": [[0, 1, "x"]]},
+   {"id": "g4", "vertex_labels": ["D", "D"], "edges": [[0, 1, "x"]]}]},
+ "INTERSECT": {"_about": "The report extent {0} (path A-A-B) has maximal generator {0,3}, which is itself only an intersection ({0,1,3} and {0,2,3}), not a report extent and not the top.",
+  "graphs": [
+   {"id": "g1", "vertex_labels": ["A", "A", "B"], "edges": [[0, 1, "x"], [1, 2, "x"]]},
+   {"id": "g2", "vertex_labels": ["A", "A"], "edges": [[0, 1, "x"]]},
+   {"id": "g3", "vertex_labels": ["A", "B"], "edges": [[0, 1, "x"]]},
+   {"id": "g4", "vertex_labels": ["A", "A", "A", "B"], "edges": [[0, 1, "x"], [2, 3, "x"]]},
+   {"id": "g5", "vertex_labels": ["D", "D"], "edges": [[0, 1, "x"]]}]},
+ "EMPTY": {"_about": "Three disjoint singleton extents; the empty extent is closed (intersection of any two).",
+  "graphs": [
+   {"id": "g1", "vertex_labels": ["A", "A"], "edges": [[0, 1, "x"]]},
+   {"id": "g2", "vertex_labels": ["B", "B"], "edges": [[0, 1, "x"]]},
+   {"id": "g3", "vertex_labels": ["C", "C"], "edges": [[0, 1, "x"]]}]},
+ "DUP": {"_about": "Edges a {0,1,2}, b {0,1,3}, c {0,4}: the new extent {0} is reached in one step by several live generators ({0,1,2}, {0,1,3}, {0,1}); its maximal generator is {0,1}.",
+  "graphs": [
+   {"id": "g1", "vertex_labels": ["A", "A", "A", "A"], "edges": [[0, 1, "a"], [1, 2, "b"], [2, 3, "c"]]},
+   {"id": "g2", "vertex_labels": ["A", "A", "A"], "edges": [[0, 1, "a"], [1, 2, "b"]]},
+   {"id": "g3", "vertex_labels": ["A", "A"], "edges": [[0, 1, "a"]]},
+   {"id": "g4", "vertex_labels": ["A", "A"], "edges": [[0, 1, "b"]]},
+   {"id": "g5", "vertex_labels": ["A", "A"], "edges": [[0, 1, "c"]]}]},
+ "SPREAD": {"_about": "Single-edge graphs only (no pattern has a larger pattern above it), with distinct Delta values: top 3, {0,1,2} 3, {3,4} 2, {5} 1, empty 0. Used for the adaptive run from threshold 1.",
+  "graphs": [
+   {"id": "g1", "vertex_labels": ["A", "A"], "edges": [[0, 1, "x"]]},
+   {"id": "g2", "vertex_labels": ["A", "A"], "edges": [[0, 1, "x"]]},
+   {"id": "g3", "vertex_labels": ["A", "A"], "edges": [[0, 1, "x"]]},
+   {"id": "g4", "vertex_labels": ["B", "B"], "edges": [[0, 1, "x"]]},
+   {"id": "g5", "vertex_labels": ["B", "B"], "edges": [[0, 1, "x"]]},
+   {"id": "g6", "vertex_labels": ["C", "C"], "edges": [[0, 1, "x"]]}]}
+}

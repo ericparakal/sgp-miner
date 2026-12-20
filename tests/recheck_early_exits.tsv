@@ -1,0 +1,2 @@
+# function	test	reason
+_check_rebind	record is _ABSENT	A result without a record: nothing of the run to compare (absent means not verified); the engine reads the record itself.

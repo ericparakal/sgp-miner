@@ -1,0 +1,390 @@
+# SGP-Miner rc21 supported-input contract of the save routes and of load_result(path, graphs). FROZEN before any code edit.
+# rc23 (this file, updated in place; the rc22 contract is preserved with the rc22 tree): the expected differences of the
+# simplified save routes, each with its exact text, route class and step (E23-E29 and E38-E40, E42 are not used):
+#   E30 graph_contract on save_result_streaming: only "GC1" (str or str subclass, by its stored text) is accepted; any other
+#       value, None included, is refused at step 3 with T-GC (InterchangeError). build_document is unchanged.
+#   E31 identity rule V governs: a present graph-pattern id that is not text or not UTF-8 encodable is T-BAD-ID (was T-TEXT,
+#       row R6i); a present effective label-scheme token whose parts cannot be read is T-BAD-ID (was T-RUN-UNK). All save
+#       routes, route class, step 9.
+#   E32 the path is converted once at step 0 (os.fspath; a str subclass by its stored text). Bytes, an object that is not a
+#       path, a NUL character, or a last part that is empty, "." or ".." are refused with T-PATH in the route's class. The
+#       destination's parent is the path's own parent text (no abspath or normpath), resolved by the kernel.
+#   E33 one gzip rule on the path's file-system bytes (longer than ".gz" and ending ".gz"): a path of exactly ".gz" is written
+#       uncompressed on the memory-saving routes; a non-UTF-8 name ending ".gz" is compressed on every route.
+#   E34 a negative value of objects, min_support, delta_threshold or max_pattern_number is refused at step 3 on the
+#       memory-saving routes with the existing range text (_RANGE_TEXT), InterchangeError; the engine routes keep
+#       ValueError. max_graph_size is outside this rule.
+#   E35 a given objects or object_universe on a result save (R1-R7, W0) is compared with the record's selection (as fca.save
+#       does); a difference, or a selection that cannot be established, is T-RUN-SET('objects' or 'object_universe') in the
+#       route's class at step 11. The extent-position pre-check of the engine routes is removed from the save path.
+#   E36 a provenance name that is not text is T-PROV and a diagnostics name that is not text is T-NUM-FIN('diagnostics')
+#       on every save route, at step 8, the first fault in stored order (provenance first, then diagnostics; a
+#       diagnostics name with a NUL keeps its own text where the record rules apply).
+#   E37 the hash read-back of R4-R7, W0e and R8 without intents names 'content' for every refusal (was the member of the
+#       first difference); R8 with intents keeps member naming.
+#   E41 the memory-saving routes stage in the path's own parent (kernel-resolved), not its lexical abspath parent.
+#   E43 the engine writer's exclusive export without a held folder (R5) is descriptor-only, like R4, R6, R7 and R8: the
+#       compiled writer writes only through /proc/self/fd/<private folder>; where that is not available the save is
+#       refused with T-STAGE (OSError) and nothing is written by name (was: a by-name private folder). Valid inputs on a
+#       system with /proc: no outcome change.
+#   E44 fca.save with intents to a .gz path: the uncompressed measuring copy is written in the save's own new private
+#       folder (mode 700) beside the target and removed with it (was: a private temporary file in TMPDIR). Predictable
+#       saves have no measuring copy (their size comes from the prediction).
+#   E45 every compiled save gives the compiled writer all 14 settings its configuration reader reads, explicitly, each a
+#       given value or the reader's own default (was: the given settings only). No output change.
+#   E46 build_document only (not a save; request with save=False), InterchangeError, step 10 right after D7: when the result
+#       stores object_stable_ids or object_id_method, the stored method must be the request's and the stored ids must equal
+#       D7, derived once under the graph_contract given (the value the document is built with); a difference, one without
+#       the other, or a D7 that cannot be derived is refused with T-NOT-RUN. Neither stored: nothing is compared (as before).
+#       This file has no build_document column.
+# rc24 (this file, updated in place): the expected differences of the rc24 save routes.
+#   E41 (rc24 addition) the memory-saving routes hold the path's own parent folder open (O_RDONLY|O_DIRECTORY, as the
+#       engine routes do) for the whole save and stage, publish and sync relative to it: the parent needs read permission
+#       (was: search permission only on the by-name route); a change of the working folder or of the folder's name
+#       during the save does not move the file. Kernel-resolved destination and no-overwrite (exclusive) are unchanged.
+#   E47 a result part that the route's writer reads unconditionally and that is missing is refused with T-NEED in the
+#       route's class at step 7, before any compiled call or file (was a raw KeyError, on R4-R8 after the private folder
+#       was made). The parts (the one required-members table, checked against the binding source and the memory-saving
+#       writer by tests/test_required_members.py): every save: result patterns, arcs, record; pattern extent, delta;
+#       graph pattern vertex_labels; record objects, final_threshold, engine_version. Result saves (R4-R7, W0): also
+#       result graph_patterns and graph pattern extent. Memory-saving routes and build_document: also record
+#       input_graphs, provenance, wall_seconds, diagnostics and graph pattern edges. A graph pattern without id keeps
+#       T-GP-ID. No input that was accepted before is refused.
+#   E48 fca.save with intents (R8T, .json and .gz) only: the output must be loadable by fca.load, so the loader's input-size
+#       limit (2 GiB, or SGP_MINER_MAX_INPUT_BYTES) applies: a .gz measuring copy larger than it is refused before the .gz
+#       write, a staged file larger than it before it is read back, with T-READBACK('content') (UNKNOWN), sgpminer.Error,
+#       nothing published; a limit that cannot be read is refused with the loader's text ("SGP_MINER_MAX_INPUT_BYTES must
+#       be a positive whole number"), sgpminer.Error, at step 3, before any compiled call. The loader's private copy
+#       needs temporary disk space (one copy of the staged file in TMPDIR, removed when it returns). Limitation: the
+#       input-size limit limits the size of the file read, not memory use (parsing can need substantially more memory
+#       than the file occupies); an abnormally large or faulty writer output may use correspondingly more memory in
+#       the read-back before it is refused (nothing published, destination unchanged). Valid saves are not affected.
+#   E49 fca.save with intents (R8T, .json and .gz) only: every pattern of the STAGED OUTPUT must have an empty occurrences
+#       array (the engine's concept-set writer writes none); a non-empty one is T-READBACK('scientific') (MISMATCH),
+#       sgpminer.Error, destination unchanged. Not affected: the caller's result (valid non-empty occurrence rows stay
+#       accepted), fca.build, fca.load, R8 without intents, the result saves and the memory-saving routes.
+#   R8T read-back (rc24): the staged file is compared with the request (canonical bytes, gzip stream, content hash,
+#       members by canonical text) and then loaded by the unchanged fca.load; T-READBACK field: 'content' for the file's
+#       own form and any loader refusal, a missing or different top-level member by its name, else 'scientific'.
+# rc24 v1.5 (this file, updated in place): one delegated correction. The save rows and texts are unchanged.
+#   E50 (v1.5, precedence restored, extended) on fca.build, compute_intents, Miner.intents, fca.equivalence_classes and
+#       fca.full_lattice the repeat check also stops at the first PATTERN the engine's reader refuses before it reads a
+#       later extent: a result pattern that is not a dict or has no 'extent'; on fca.build (its reader reads each
+#       pattern's delta after the extent) a delta missing or not a whole number from 0 below 2**64; a population member
+#       without 'vertex_labels', without a text 'id', or without 'extent'. The call reaches the engine as in v1.1/v1.2
+#       and the engine's refusal (TypeError / KeyError / OverflowError) stays first; a repeat read before it is refused.
+# rc24 v1.4 (this file, updated in place): delegated defect corrections. The save rows and texts are unchanged.
+#   E41 (v1.4 update) every library save route (R7, R8, R8T, W0e, R4, XE; W0s, R1, SRS, XS) opens the path's own parent
+#       (same flags) at step 0, directly after the path is converted and before any other input is read or checked,
+#       and holds it until the save ends; every later step writes into that folder. A failure to open it is recorded and
+#       raised at the writer's established open point (after every input refusal and after the .gz size refusal), same
+#       class and text. The command's held folder (HE, HS) is unchanged. Race-only differences: a parent missing at
+#       step 0 and made during validation is not used (the open failure is raised as before); a held parent removed
+#       during validation fails later, at staging, with an OSError, and nothing is published.
+#   E50 (v1.4, precedence restored) on fca.build, compute_intents, Miner.intents, fca.equivalence_classes and
+#       fca.full_lattice the repeat check stops at the first extent member the engine would refuse (not a whole number;
+#       on fca.equivalence_classes also not from 0 below 2**64), so that call reaches the engine as before and the
+#       engine's conversion refusal (TypeError / OverflowError) stays first; a repeat earlier in stored order is refused.
+#   E51 (v1.4) ConceptSet.to_json() compares the view's line breaks with the concept count taken once at construction
+#       (not the public `concepts` list, which a caller may edit).
+#   L15 (v1.4) fca.load and load_result open the file with O_NONBLOCK, take its type and size from fstat, then switch
+#       the descriptor back to blocking reads: a named pipe with no writer is refused promptly ("not a valid ... file")
+#       instead of waiting; a writer that connects only after the open is not waited for (race-only difference).
+# rc24 v1.3 (this file, updated in place): the two corrections. The save rows and texts are unchanged.
+#   E50 (v1.3, extended) one extent-uniqueness check (sgpminer._refuse_repeated_member) on every route that takes a caller's
+#       extents: the save routes (step 7 above, unchanged) and, in sgpminer.Error, before any compiled call:
+#       fca.build, compute_intents, Miner.intents: each pattern extent of the result, at the member's second occurrence,
+#           after that member's 'not a graph' and 'not in the object universe' checks (non-whole members left to the
+#           engine, as before): T-EXT-REP. Graph-pattern extents of the result are not read by the engine there: unchanged.
+#       fca.equivalence_classes: each population extent, after the snapshot and the simple-graph check; members that are
+#           not whole numbers from 0 below 2**64 are left to the engine: T-GP-EXT-REP.
+#       fca.full_lattice: each population extent, at the member's second occurrence, after that member's check against
+#           the first `objects` graphs (and after the 'objects' and object_universe checks): T-GP-EXT-REP.
+#       Never deduplicated. Valid inputs and engine-made results and populations reach the engine unchanged.
+#   EQC (v1.3) fca.equivalence_classes groups by set: each population extent whose members are all whole numbers from 0
+#       below 2**64 is passed to the engine in ascending order (its one order-independent form), so the engine's grouping
+#       by the exact extent compares sets; class extents are ascending; class order (first appearance), member positions
+#       and support_closed unchanged. Engine-made populations (ascending) are passed unchanged.
+# rc24 v1.2 (this file, updated in place): the targeted corrections.
+#   E41 (v1.2) the memory-saving library routes open the path's own parent BEFORE the first pass (was: after it) and hold
+#       it to the end; the window in which a working-folder change or a folder rename and recreate could redirect the
+#       publication, or replace an unrelated file, is closed. The refusal for a parent that cannot be opened (OSError)
+#       and every input refusal (steps 0-12) are unchanged; kernel-resolved destination and no-overwrite are unchanged.
+#   E50 a pattern extent or a graph-pattern extent that names the same object more than once is refused at step 7, in
+#       the walk order, at the member's second occurrence and after that member's own checks (True/False, not a graph,
+#       outside the universe keep their texts and precedence), in the route's class (sgpminer.Error on R4-R8 and W0e,
+#       InterchangeError on the memory-saving routes and build_document), before any compiled call or file:
+#       T-EXT-REP = a pattern's extent names the same object more than once
+#       T-GP-EXT-REP = a graph pattern's extent names the same object more than once
+#       Never deduplicated; no quantity recomputed. fca.load (pattern and concept extents) and load_result (pattern and
+#       graph-pattern extents) refuse such a file with their fixed loader texts, before the engine's loader. Not changed
+#       (not in this version): fca.build, compute_intents and Miner.intents (no save; native code).
+#   E51 ConceptSet.to_json() only: a view in which a provenance name or value, the engine version or the object-ID method
+#       holds a C0 control character (U+0000-U+001F; the engine's view writes them unescaped, so the view is not JSON) is
+#       refused with sgpminer.Error ("the concept set has text with a control character that its JSON view (to_json)
+#       cannot show; the concept set and its saved file keep the text"). Detection: the view's line breaks are not
+#       exactly one per concept plus three, or another C0 character is present. No input, load, build or save is
+#       restricted; NUL handling of loads and saves unchanged.
+#   R8T read-back (v1.2): the loader's checks (fca.load's own, fca._load_checked) receive the exact bytes the request
+#       comparison read on the one descriptor, under req.input_limit (the one step-3 read); the staged entry is not opened
+#       again. The comparison checks the depth (64) before json parsing (T-READBACK('content')). fca.load resolves its
+#       limit once (same refusals and results).
+#   E36 (v1.2) on the save routes a diagnostic value is converted (once) at step 8 after its name and NUL checks, in stored
+#       order (was: at step 6); texts, classes and order of refusals unchanged; build_document unchanged.
+#   Containment (v1.2): a fca_concept_incidence answer of the wrong shape (not a list, wrong row count or length) is UNKNOWN through
+#       the one dispatcher (same text and class).
+#   T-NEED = a result part is missing: '{part}' (see docs/MANUAL.md, 'Supported input types')
+#       ({part}: 'patterns', 'arcs', 'graph_patterns', 'record', or the dotted 'record.NAME', 'pattern.NAME',
+#       'graph_pattern.NAME', e.g. 'record.objects')
+#   T-PATH = the path must be text or a path-like object naming a file
+#   T-GC   = graph_contract must be 'GC1', the only graph contract of this engine
+#   T-READBACK field (rc23, E37): 'content' on every hash read-back; R8 with intents as the rc22 rule below.
+#   Matrix corrections (no behaviour change): C5 differs_from_run expects zero compiled calls (the refusal is in Python);
+#   the cross-route request comparison fails on a missing observation and requires exactly one request per save.
+# rc22 copy of the rc21 frozen contract below (that file is kept unchanged). The ONLY change: the T-PROV text (a provenance
+# name or value, checked item by item in stored order; expected difference E14). Every other row and text is the rc21 one.
+# Three variant expectations of save_contract_matrix_support.generate() follow the identity-validity rule (E2/E3): R17t
+# other_text ('xx', not a token's form), R19 ids_short (ids of the wrong number) and R19 method_adapter_other (an adapter
+# method over fallback-form ids) are T-BAD-ID (were T-NOT-RUN, T-NOT-RUN and T-RUN-SET object_id_scheme).
+# C5 differs_from_run (the name 'raw' with other attributes): the token is derived before the run settings are compared,
+# and the engine's own rule refuses this scheme (T-SCH-RAW in the route's class; was T-RUN-SET label_scheme,
+# which the earlier stand-in's fixed token gave). R20 changed: one canonical call per graph pattern may precede the
+# containment refusal (calls=label_scheme_token+canonical_serialization+fca_concept_incidence).
+# Frozen texts (above: T-TOKEN, T-STAGE (staging unavailable, OSError), T-SCH-RAW, T-PROV revised, and the new numeric text named T-NUM in
+# the approved decision, coded T-NUM-FIN here because this contract's T-NUM is the earlier 'is not a number' text):
+#   E19 wall_seconds or a diagnostic that is not finite, or whose "%.6f" text is longer than 63 bytes, is refused at the
+#       boundary on every route with T-NUM-FIN ('wall_seconds' or 'diagnostics'), in the route's class, before any compiled
+#       call; valid values are written unchanged.
+#   E20 the checks that need no compiled call refuse before the compiled derivations (token cross-check, canonical
+#       calls, containment); for an input with several faults the reported refusal may change.
+#   E21 the reserved name 'raw' with other attributes is refused with T-SCH-RAW in the route's class (InterchangeError on
+#       the memory-saving routes, sgpminer.Error on the engine routes; D3(b)), the same text and step on every route, in
+#       Python, after identity validity and before the run settings; no compiled call.
+#   E22 a graph pattern without 'canonical' is accepted on the memory-saving routes; its canonical text is derived from
+#       the validated private request (the same compiled call as the engine route) and written as the engine route
+#       writes it.
+#   T-READBACK field: 'content' for RB-0 (regular file, canonical form, gzip, recomputed content hash) and RB-2; a
+#       member missing from the file is named itself (e.g. 'provenance'); else
+#       the top-level member of the first difference (e.g. 'universe'). Any read-back exception is T-READBACK('content').
+# Source: the approved structural correction (s1.3-1.5, D1-D4) with the approved clarifications: tuple containers (D3),
+# attributed-graph serializer dependency (O1), the documented Mapping extensions (MANUAL "other part of the result that is a
+# mapping"), the FCA differences (O2), Boolean settings (C3). One row per field. The conformance matrix is generated from THIS
+# file only (save_contract_matrix_support.generate()), never from implementation tables.
+#
+# Route groups:  FAC_S = R1 sgp_miner_api.save_result (streaming), R2 streaming exclusive, R3 streaming dir_fd
+#                FAC_E = R4 sgp_miner_api.save_result (SGP_MINER_SERIALIZER=engine), R5 engine exclusive, R6 engine held folder
+#                SR = R7 sgpminer.save_result      FS = R8 sgpminer.fca.save      LG = L2 load_result(path, graphs) (graphs only)
+# Error class per route group: FAC_S InterchangeError; FAC_E, SR, FS, LG sgpminer.Error (except where `errclass` says TypeError).
+# Container codes: L list or subclass (by stored items); T tuple or subclass (by stored items); Rg range; D dict or subclass (by
+#   stored items); M registered collections.abc.Mapping (one call of items()); Pm protocol mapping (type has __getitem__ and
+#   items() or keys(); result and record only); Pi object with items() (provenance and diagnostics only, as the existing
+#   memory-saving writer reads them). '-' = the field is not an input of that route. 'O1' = refused on that route by O1.
+# Scalar codes: W whole number (True/False tested FIRST and refused; then int or int subclass by stored value; anything else
+#   refused); X text (str or str subclass, by stored text, UTF-8 encodable; anything else refused); B true/false setting (True,
+#   False accepted; other values by their truth, unchanged); F measurement (existing _as_double rule, unchanged).
+# Every representation outside a field's list is refused BY TYPE, WITHOUT ITERATION (zero next()/__iter__ calls).
+# Texts (exact):
+#   T-SEQ      = a result or graph part is not a supported type: '{field}' must be a list or tuple (see docs/MANUAL.md, 'Supported input types')
+#   T-SEQ-RG   = a result or graph part is not a supported type: '{field}' must be a list or tuple, or a range (see docs/MANUAL.md, 'Supported input types')
+#   T-MAP      = a result or graph part is not a supported type: '{field}' must be a dict (see docs/MANUAL.md, 'Supported input types')
+#   T-MAP-M    = a result or graph part is not a supported type: '{field}' must be a dict or a mapping (see docs/MANUAL.md, 'Supported input types')
+#   T-BOOL-END = an edge endpoint is True or False, not a whole number
+#   T-BOOL-NUM = '{field}' is True or False, not a whole number
+#   T-WHOLE    = '{field}' is not a whole number
+#   T-TEXT     = '{field}' must be text
+#   T-TF       = an object universe or extent member is True or False, not a whole number        (existing _TRUE_OR_FALSE)
+#   T-OCC-W    = an occurrence position is not a whole number                                     (existing _OCC_NOT_WHOLE)
+#   T-OCC-G    = an occurrence refers to a graph that is not given                                (existing)
+#   T-OCC-V    = an occurrence maps to a vertex that is not in its graph                          (existing)
+#   T-OCC-2    = an occurrence must have exactly 2 items                                          (existing, engine package)
+#   T-OCC-ROW  = an occurrence row must be a pair (a list or tuple of 2 items) or a dict with exactly the keys 'graph', 'host_vertex' and 'host_source' (see docs/MANUAL.md, 'Supported input types')
+#   T-OCC-SRC  = an occurrence's host sources are not its graph's vertex sources at its host vertices
+#   T-NOT-MAPPING = the result and its record must each be a dict or a mapping; nothing was written   (existing, FAC)
+#   T-CAP      = 'max_pattern_number' must be a whole number, not True or False                   (existing _CAP_NOT_BOOL)
+#   T-O1-SR    = existing _ATTRIBUTED_RESULT text;  T-O1-FS = existing _ATTRIBUTED_CONCEPTS text
+# Range texts are given per field (existing texts; new ones marked NEW).
+# rc20 CHANGES (frozen before any rc20 code; documented changes):
+#  ONE READER: every result field is read once by its field's rule (type checked BEFORE reading) into a private copy of plain
+#   lists and dicts of exact values; a container in the wrong role is kept unread and refused by type; keys outside the rows
+#   below are neither read nor copied. Both front ends use the same reader. One settings snapshot is checked and used.
+#  Pi (C-a, confirmed deliberate): an object whose `items` attribute, looked up on the object itself, is callable; read by ONE
+#   call of items(). Same rule on FAC_S and FAC_E.
+#  Alias (C-b): `collect_occurrences` is accepted on every save route; both names given: equal truth accepted, different refused.
+#  Texts added:
+#   T-PROV     = a provenance name or value is not text; such a file could not be loaded
+#   T-NUM      = a measurement in the record (wall_seconds or a diagnostic) is not a number
+#   T-ALIAS    = 'occurrences' and 'collect_occurrences' are both given with different values
+#   T-REP      = the object selection names the same object more than once
+#   T-NOTG     = the object universe has a position that is not a graph
+#   T-O1-SR    = sgpminer.save_result saves results of labelled graphs only (graphs with 'vertex_labels'); a result mined from attributed graphs can be saved by the memory-saving writer (the default serializer of sgp_miner_api.save_result) when the run used adapter object IDs
+#   T-O1-FS    = fca.save saves concept sets of labelled graphs only (graphs with 'vertex_labels'); a concept set of attributed graphs cannot be saved
+#   T-O1-LG    = load_result(path, graphs) checks a saved result against labelled graphs only (graphs with 'vertex_labels'); a graph with 'vertex_attributes' and no 'vertex_labels' cannot be given
+#   T-UNKNOWN-E = '{field}' is an invalid keyword argument for this function  (existing binding text; TypeError; now given before anything)
+#  Identity (F-D): a record digest that the supplied graphs cannot reproduce is refused (the existing "they do not match the
+#   result's graph identity" text); a result with saved patterns whose recheck cannot be made is refused with "the supplied graphs
+#   do not match the saved result"; a range record universe is rechecked as its own members.
+# rc21 CHANGES (frozen before any rc21 code; documented changes):
+#  ONE BOUNDARY: every save route (R1-R8, the private helper _write_result, L2 graphs only, build_document as not-a-save)
+#   builds ONE private frozen SaveRequest first; nothing after it reads a caller object. The request holds tuples, read-only
+#   dicts and exact str/int/float/bool/None only; an exact tuple of exact int/str given by the caller may be shared as is.
+#  ORDER at the boundary (#4, #7): (1) setting names (unknown refused before anything is read); (2) the settings container
+#   (positional helper: exact dict, D3(a)); (3) every setting value; (4) the graphs; (5) settings that need the graph count;
+#   (6) the result (one reader); (7) the contract walk; (8) record rules, NUL names, provenance values, measurements;
+#   (9) derived values (scheme token, object ids, universe id); (10) the rechecks (identity, saved patterns, run settings),
+#   which may call the compiled containment search; (11) the writer. A refusal at step k means nothing of steps > k ran.
+#  D3(b) LABEL SCHEME = the mine() contract exactly (rc20 __init__.py:110, :114-124, :734-777; tests/test_mine_checks.py:366-382):
+#   an exact dict; keys exact str from name, vertex_attributes, edge_attributes, token, definition; name and vertex_attributes
+#   required; name exact str of letters, digits, '_' or '-'; vertex_attributes non-empty; each attribute list an exact list
+#   or exact tuple of exact str; token and definition values not read. None (or left out) is the raw scheme. Normalized once
+#   to (name, tuple, tuple). Refused with mine()'s classes and texts on every save route (route error class where mine()
+#   gives sgpminer.Error). mine() itself is unchanged.
+#  D3(a) the positional settings of the private helper (_write_result, R2 R3 R5 R6) must be an exact dict (T-CFG), checked
+#   before any of it is read. D4: _write_result is private to the command (not a supported interface); its checks are kept.
+#  D3(c) identities: input_graphs_sha256, label_scheme_token, object_stable_ids, object_id_method: absent = not verified (as
+#   before); present but malformed, incomplete (ids without method or method without ids; fallback method without a text
+#   token) or of an unknown method = T-BAD-ID; present and different = T-NOT-RUN. Never treated as absent.
+#  D3(d) object_id_scheme is compared with the run (effective_config.object_id_scheme, and a stored adapter method).
+#  O4 run settings: effective_config absent = not compared; present with a compared setting missing or unreadable = T-RUN-UNKNOWN.
+#  READER (#5 #6 #9): a keys-only protocol result or record has only the field names of its row looked up; effective_config
+#   has only the compared settings read; a Pi object's `items` is looked up ONCE and that callable is called; a Pm object's
+#   items() or keys() is looked up once on its type and that function is called; a caller list or tuple met twice gives
+#   one copy; an exact tuple of exact int or str is shared, not copied.
+#  C4 spellings: an unknown text value is refused in Python on every save route (T-SPELL); never passed to the compiled engine.
+#  C7 provenance and object_id_scheme settings: mine()'s rules (exact dict of exact text; exact text or None).
+#  Texts added in rc21:
+#   T-CFG      = the settings must be an ordinary dict whose names are ordinary text
+#   T-NAME-S   = unknown configuration keys: a name that is not text
+#   T-UNKNOWN-S = unknown configuration keys: {field}
+#   T-EXACT    = a setting or argument name is not an ordinary text string
+#   T-SPELL    = {field}: unknown value {shown}; accepted values: {accepted}
+#   T-SPELL-T  = '{field}' must be text
+#   T-SCH-DICT = 'label_scheme' must be an ordinary dict
+#   T-SCH-RAW  = label scheme: the name 'raw' is reserved for the built-in raw scheme
+#   T-TOKEN    = the engine's label-scheme token differs from the checked request's; nothing was written
+#   T-STAGE    = the engine's writer cannot write inside a private staging folder on this system; nothing was written
+#   T-NUM-FIN  = '{field}' must be a finite number that can be written in the file
+#   T-GP-ID    = a saved pattern's identity does not follow from its graph
+#   T-SCH-UTF8 = 'label_scheme': '{field}' must be text that can be written as UTF-8
+#   T-READBACK = the engine's writer wrote a different '{field}' from the checked request; nothing was written
+#   T-SCH-KEYS = 'label_scheme' must have ordinary text keys
+#   T-SCH-KEY  = 'label_scheme' has a key that is not a label scheme key
+#   T-SCH-NEED = 'label_scheme' needs 'name' and 'vertex_attributes'
+#   T-SCH-NAME = 'label_scheme': 'name' must be ordinary text
+#   T-SCH-ATTR = 'label_scheme': '{field}' must be an ordinary list or tuple of ordinary text
+#   T-SCH-OK   = 'label_scheme': 'name' must be letters, digits, '_' or '-'
+#   T-SCH-EMPT = 'label_scheme': 'vertex_attributes' must not be empty
+#   T-RUN-SET  = a setting differs from the run's setting: '{field}'
+#   T-RUN-UNK  = the run's setting '{field}' cannot be read from the result's record
+#   T-PROVSET  = 'provenance' must be an ordinary dict of text to text
+#   T-PROV-NUL = 'provenance' has a name that contains a NUL character
+#   T-OIDS     = 'object_id_scheme' must be ordinary text
+#   T-BAD-ID   = the result's graph identity is not valid
+#   T-NOT-RUN  = the graphs given are not the run's graphs: they do not match the result's graph identity
+#   T-NOT-SAV  = the supplied graphs do not match the saved result
+#   T-OID-ALL  = SaveResult: either every graph supplies an object_id or none does
+#   T-OID-SCH  = SaveResult: adapter object IDs require Config::object_id_scheme
+#   T-FILE     = the result file is not a valid SGP-Miner mining result; nothing was loaded
+# matrix (rc21): EVERY row that applies to a save route has cases; 'yes' is the only value. A row's variants are fixed by its
+#  kind in the generator; the coverage check fails if any applicable row has no positive, no refusal
+#  or (for a row on two or more routes) no cross-route case.
+id	field	locator	kind	FAC_S	FAC_E	SR	FS	LG	scalar	text_container	text_bool	text_nonvalue	text_range	range_values	errclass	matrix	basis
+G1	graphs	graphs	SEQ	L,T	L,T	L,T	L,T	L,T	-	T-SEQ	-	-	-	-	route	yes	existing save rule; RESTRICTION: generators and other iterables refused (D2); LG included
+G2	graph	graphs[0]	MAP	D,M	D,M	D	D	D	-	FAC:T-MAP-M;SR,FS,LG:T-MAP	-	-	-	-	route	yes	Mapping graphs on FAC only (rc17 #12, documented); engine package interface is dict (s1.4)
+G3	vertex_labels	graphs[0].vertex_labels	SEQ	L,T	L,T	L,T	L,T	L,T	X	T-SEQ	-	-	-	-	route	yes	-
+G3x	vertex label	graphs[0].vertex_labels[0]	X	Y	Y	Y	Y	Y	X	-	-	T-TEXT	-	-	route	yes	X refused by type (non-text values never reach the compiled engine)
+G4	vertex_sources	graphs[0].vertex_sources	SEQ	L,T	L,T	L,T	L,T	L,T	X	T-SEQ	-	-	-	-	route	yes	empty or one per vertex (existing mine() text: "graph {at}: 'vertex_sources' must be empty or have one entry per vertex")
+G4x	vertex source	graphs[0].vertex_sources[0]	X	Y	Y	Y	Y	Y	X	-	-	T-TEXT	-	-	route	yes	-
+G5	vertex_attributes	graphs[0].vertex_attributes	ATTR	L,T	O1	O1	O1	O1LG	D str->X	T-SEQ	-	T-TEXT(vertex attribute)	-	-	route	yes	CHANGE (F-C): attribute rows D (M on FAC) of text -> text; an attributed edge label is a D (M on FAC) of text -> text (plain text refused, T-MAP/T-MAP-M 'edge attributes'); O1 kept on FAC_E, SR, FS; LG refuses an attributed-only graph before the loader (T-O1-LG); metadata and other graph keys are not read or copied (C-c)
+G6	edges	graphs[0].edges	SEQ	L,T	L,T	L,T	L,T	L,T	-	T-SEQ	-	-	-	-	route	yes	-
+G6e	edge	graphs[0].edges[0]	SEQ	L,T	L,T	L,T	L,T	L,T	-	T-SEQ	-	-	-	-	route	yes	exactly 3 items (existing text "each edge must have 3 items" not varied)
+G6p	edge endpoint	graphs[0].edges[0][0]	W	Y	Y	Y	Y	Y	W	-	T-BOOL-END	T-WHOLE(edge endpoint)	graph 0: an edge endpoint is not a vertex of the graph	-1;BIG	route	yes	CHANGE: True/False endpoints refused everywhere (as mine()); range checked on every route incl. FAC_S (NEW on FAC_S)
+G6l	edge label	graphs[0].edges[0][2]	X	Y	Y	Y	Y	Y	X	-	-	T-TEXT	-	-	route	yes	labelled graphs; attributed edge labels are D str->X (G5, streaming only)
+G7	object_id	graphs[0].object_id	OID	Y	Y	Y	Y	Y	X	-	-	T-TEXT	-	-	route	yes	rc21: matrix cases (adapter baseline: every graph an object_id, object_id_scheme 's' as the run's); a str subclass by its stored text; only some graphs with an object_id: T-OID-ALL; object ids with an empty object_id_scheme: T-OID-SCH (both refused at the boundary on every save route, before any compiled call)
+R1	result	result	MAP	D,M,Pm	D,M,Pm	D	D	-	-	FAC:T-NOT-MAPPING;SR,FS:T-MAP	-	-	-	-	route	yes	FAC extension documented (MANUAL "What is copied", rc17 #12); engine package keeps dict; FAC_E adapts the top level by one read
+R2	patterns	result.patterns	SEQ	L,T	L,T	L,T	L,T	-	-	T-SEQ	-	-	-	-	route	yes	-
+R2p	pattern	result.patterns[0]	MAP	D,M	D,M	D	D	-	-	FAC:T-MAP-M;SR,FS:T-MAP	-	-	-	-	route	yes	documented Mapping extension (other part of the result) on FAC
+R3	extent	result.patterns[0].extent	SEQ	L,T	L,T	L,T	L,T	-	W	T-SEQ	-	-	-	-	route	yes	NO range (streaming never wrote one: X4)
+R3e	extent member	result.patterns[0].extent[0]	W	Y	Y	Y	Y	-	W	-	T-TF	T-WHOLE(extent)	a pattern's extent has a member that is not a graph	-1;BIG	route	yes	in the object universe: existing "a pattern's extent has a member that is not in the object universe"
+R4	delta	result.patterns[0].delta	W	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(delta)	T-WHOLE(delta)	'delta' must be from 0 to 18446744073709551615	-1;BIG	route	yes	CHANGE (X2/X2'); range text NEW
+R5	arcs	result.arcs	SEQ	L,T	L,T	L,T	L,T	-	-	T-SEQ	-	-	-	-	route	yes	-
+R5a	arc	result.arcs[0]	SEQ	L,T	L,T	L,T	L,T	-	-	T-SEQ	-	-	-	-	route	yes	exactly 2 items (existing "an arc must have exactly 2 items")
+R5e	arc item	result.arcs[0][0]	W	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(arc)	T-WHOLE(arc)	an arc refers to a pattern that is not in the result	-1;BIG	route	yes	CHANGE (X1/X1'); text arc items refused (X1)
+R6	graph_patterns	result.graph_patterns	SEQ	L,T	L,T	L,T	L,T	-	-	T-SEQ	-	-	-	-	route	yes	-
+R6p	graph pattern	result.graph_patterns[@gp]	MAP	D,M	D,M	D	D	-	-	FAC:T-MAP-M;SR,FS:T-MAP	-	-	-	-	route	yes	documented Mapping extension on FAC
+R6i	graph pattern id	result.graph_patterns[@gp].id	X	Y	Y	Y	Y	-	X	-	-	T-BAD-ID	-	-	route	yes	rc23 E31: identity rule V governs; a present id that is not text or not UTF-8 encodable is T-BAD-ID at step 9 (was T-TEXT at the walk); a str subclass is read by its stored text; build_document (not a save) keeps T-TEXT
+R6c	graph pattern canonical	result.graph_patterns[@gp].canonical	X	Y	Y	Y	Y	-	X	-	-	T-TEXT	-	-	route	yes	-
+R7	graph pattern vertex_labels	result.graph_patterns[@gp].vertex_labels	SEQ	L,T	L,T	L,T	L,T	-	X	T-SEQ	-	-	-	-	route	yes	as G3 (#2: deque labels no longer skip the embedding check)
+R7x	graph pattern vertex label	result.graph_patterns[@gp].vertex_labels[0]	X	Y	Y	Y	Y	-	X	-	-	T-TEXT	-	-	route	yes	-
+R7d	graph pattern edges	result.graph_patterns[@gp].edges	SEQ	L,T	L,T	L,T	L,T	-	-	T-SEQ	-	-	-	-	route	yes	-
+R7e	graph pattern edge	result.graph_patterns[@gp].edges[0]	SEQ	L,T	L,T	L,T	L,T	-	-	T-SEQ	-	-	-	-	route	yes	exactly 3 items
+R7p	graph pattern edge endpoint	result.graph_patterns[@gp].edges[0][0]	W	Y	Y	Y	Y	-	W	-	T-BOOL-END	T-WHOLE(edge endpoint)	graph pattern @gp: an edge endpoint is not a vertex of the graph	-1;BIG	route	yes	CHANGE: bool endpoints (X2)
+R7l	graph pattern edge label	result.graph_patterns[@gp].edges[0][2]	X	Y	Y	Y	Y	-	X	-	-	T-TEXT	-	-	route	yes	-
+R7s	graph pattern vertex_sources	result.graph_patterns[@gp].vertex_sources	SEQ	L,T	L,T	L,T	L,T	-	X	T-SEQ	-	-	-	-	route	yes	NEW (F-A): read by the reader (the compiled writer reads it)
+R7sx	graph pattern vertex source	result.graph_patterns[@gp].vertex_sources[0]	X	Y	Y	Y	Y	-	X	-	-	T-TEXT	-	-	route	yes	NEW (F-A)
+R8	graph pattern extent	result.graph_patterns[@gp].extent	SEQ	L,T	L,T	L,T	L,T	-	W	T-SEQ	-	-	-	-	route	yes	no range
+R8e	graph pattern extent member	result.graph_patterns[@gp].extent[0]	W	Y	Y	Y	Y	-	W	-	T-TF	T-WHOLE(extent)	a graph pattern's extent has a member that is not a graph	-1;BIG	route	yes	in the object universe: existing "a graph pattern's extent has a member that is not in the object universe"
+R9	occurrences	result.graph_patterns[@gp].occurrences	SEQ	L,T	L,T	L,T	L,T	-	-	T-SEQ	-	-	-	-	route	yes	-
+R10	occurrence row	result.graph_patterns[@gp].occurrences[@row]	ROW	L,T,D,M	L,T,D,M	L,T,D	L,T,D	-	-	T-OCC-ROW	-	-	-	-	route	yes	pair = L,T of exactly 2 (T-OCC-2); dict row = R12; Mapping row on FAC (documented extension)
+R10g	occurrence graph	result.graph_patterns[@gp].occurrences[@row][0]	W	Y	Y	Y	Y	-	W	-	T-OCC-W	T-OCC-W	T-OCC-G	-1;BIG	route	yes	-
+R11	host_vertex	result.graph_patterns[@gp].occurrences[@row][1]	SEQ	L,T	L,T	L,T	L,T	-	W	T-SEQ	-	-	-	-	route	yes	NO range, no deque, no set (X5, #1)
+R11e	occurrence host vertex	result.graph_patterns[@gp].occurrences[@row][1][0]	W	Y	Y	Y	Y	-	W	-	T-OCC-W	T-OCC-W	T-OCC-V	-1;BIG	route	yes	< 2^32, < vertices, < sources if any
+R12	dict occurrence row	result.graph_patterns[@gp].occurrences[@row]	DICTROW	Y	Y	Y	Y	-	-	T-OCC-ROW	-	-	T-OCC-SRC	-	route	yes	EXPANSION to SR and FS (D3). Rule order (s4): shape; graph and host W (bool first, T-OCC-W); graph range; host range; host_source L,T of X then the sources rule (equal to G's vertex_sources at host_vertex, or [] when G has none); then the row is replaced by the pair [graph, host_vertex] IN PLACE in the existing private snapshot; one-to-one; embedding (option C text on the loaded route). FS: one-to-one and embedding not applied (O2). D3 TUPLE CLARIFICATION: both result snapshots hold every occurrence sequence that contains a row as a new private list (a tuple is shared only when all its items are str/int/float/bool/None, which no row is), so the replacement is made in that private list; no tuple is modified and no second snapshot is made. Tuple cases (tuple occurrences, tuple host_vertex, tuple host_source, tuple subclass) are in the matrix. rc20: EXACT KEY SET kept by the reader; any other key, text or not, refused (T-OCC-ROW) on every route.
+R12s	host_source	(dict row).host_source	SEQ	L,T	L,T	L,T	L,T	-	X	T-SEQ	-	-	-	-	route	yes	-
+R13	record	result.record	MAP	D,M,Pm	D,M,Pm	D	D	-	-	FAC:T-NOT-MAPPING;SR,FS:T-MAP	-	-	-	-	route	yes	as R1
+R14o	objects	result.record.objects	W	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(objects)	T-WHOLE(objects)	the record's object count is not a whole number from 0 up	-1	route	yes	CHANGE: bool refused (X7 family); more than the graphs: existing "the record has more objects than there are graphs"
+R14i	input_graphs	result.record.input_graphs	W	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(input_graphs)	T-WHOLE(input_graphs)	'input_graphs' must be from 0 to 18446744073709551615	-1;BIG	route	yes	CHANGE: bool refused; range text NEW; a count other than the graphs keeps each route's existing text (not varied)
+R14f	final_threshold	result.record.final_threshold	W	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(final_threshold)	T-WHOLE(final_threshold)	'final_threshold' must be from 0 to 18446744073709551615	-1;BIG	route	yes	CHANGE: bool refused; range text NEW
+R15	object_universe	result.record.object_universe	SEQ	L,T,Rg	L,T,Rg	L,T,Rg	L,T,Rg	-	W	T-SEQ-RG	-	-	-	-	route	yes	unchanged acceptance (range documented); distinct; count = objects (existing texts)
+R15e	record universe member	result.record.object_universe[0]	W	Y	Y	Y	Y	-	W	-	T-TF	T-WHOLE(object_universe)	the object universe has a position that is not a graph	-1;BIG	route	yes	-
+R16p	provenance	result.record.provenance	MAP	D,M,Pi	D,M,Pi	D	D	-	X	FAC:T-MAP-M;SR,FS:T-MAP	-	T-PROV	-	-	route	yes	names rules existing (NUL, not-text names: unchanged per route); values X (existing "a provenance value is not text; such a file could not be loaded" on FAC_S) rc20: values normalized by the reader before staging on every route (F-11): text by stored text, else T-PROV; Pi per C-a.
+R16d	diagnostics	result.record.diagnostics	MAP	D,M,Pi	D,M,Pi	D	D	-	F	FAC:T-MAP-M;SR,FS:T-MAP	-	T-NUM	-	-	route	yes	values F (existing) rc20: values normalized by the reader before staging on every route (F-11): _as_double once, else T-NUM; Pi per C-a.
+R16pv	provenance value	result.record.provenance.tool	PV	Y	Y	Y	Y	-	X	-	-	T-PROV	-	-	route	yes	NEW (F-11): before staging on every route
+R16dv	diagnostic value	result.record.diagnostics.seconds_a	F	Y	Y	Y	Y	-	F	-	-	T-NUM	-	-	route	yes	NEW (F-11): _as_double once, before staging
+R17v	engine_version	result.record.engine_version	X	Y	Y	Y	Y	-	X	-	-	T-TEXT	-	-	route	yes	NEW (F-A): read once, text by stored text
+R17w	wall_seconds	result.record.wall_seconds	F	Y	Y	Y	Y	-	F	-	-	T-NUM	-	-	route	yes	NEW (F-11): _as_double once, before staging
+R17t	label_scheme_token	result.record.label_scheme_token	IDTOK	Y	Y	Y	Y	-	X	-	-	T-BAD-ID	-	-	route	yes	rc21 D3(c): absent = not used; present and not text = T-BAD-ID; on a loaded result (stored ids, fallback method) a different text = T-NOT-RUN
+R17d	input_graphs_sha256	result.record.input_graphs_sha256	IDDIG	Y	Y	Y	Y	-	X	-	-	T-BAD-ID	-	-	route	yes	rc21 D3(c): absent = not verified; present and not 64 lowercase hex = T-BAD-ID; graphs that do not give it = T-NOT-RUN
+R18	effective_config	result.record.effective_config	MAP	D,M	D,M	D	D	-	-	FAC:T-MAP-M;SR,FS:T-MAP	-	-	-	-	route	yes	compared, not written; SNAPSHOT CHANGE: now copied on SR and FS (s3)
+R18r	run settings (effective_config entries)	result.record.effective_config.<name>	RUNCFG	Y	Y	Y	Y	-	-	-	-	T-RUN-UNK	-	-	route	yes	rc21 O4: effective_config absent = not compared; present, with a compared setting missing or unreadable = T-RUN-UNK; a readable different value = T-RUN-SET
+R19	object_stable_ids, object_id_method	result.*	IDSTORED	Y	Y	Y	Y	-	-	-	-	T-BAD-ID	-	-	route	yes	rc21 D3(c): both absent = not verified; one without the other, ids not a list or tuple of text, or a method other than fallback:as-supplied-serialization or adapter:<text> = T-BAD-ID; ids the graphs do not give = T-NOT-RUN; an adapter method other than the given object_id_scheme = T-RUN-SET(object_id_scheme)
+R20	occurrence_sources	result.graph_patterns[@gp].occurrence_sources	OSRC	Y	Y	Y	Y	-	X	-	-	T-NOT-SAV	-	-	route	yes	rc21: loaded results only: compared in the saved-pattern recheck (not written; the writers recompute the sources); a value that differs from the graphs, or is not a list of lists of text = T-NOT-SAV
+C1c	settings container (positional helper)	config	CFG	D	D	-	-	-	-	T-CFG	-	-	-	-	TypeError	yes	rc21 D3(a): the private helper _write_result (R2 R3 R5 R6) takes an exact dict only, checked before any of it is read (zero reads of another kind); R1 R4 R7 R8 receive **config, always an exact dict
+C1n	setting names	config.<name>	NAMES	Y	Y	Y	Y	-	-	-	-	FAC_S:T-UNKNOWN-S;FAC_E,SR,FS:T-UNKNOWN-E	-	-	FAC_S:InterchangeError;FAC_E,SR,FS:TypeError	yes	unknown name refused FIRST, before the graphs, the result or any value is read (#4); a name that is not exact text: T-EXACT on the keyword routes (TypeError), T-NAME-S on R2 R3, T-UNKNOWN-E on R5 R6
+C2a	objects (setting)	config.objects	CFGW	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(objects)	T-WHOLE(objects)	-	-	route	yes	CHANGE: bool refused (X7) rc20: int subclass read by stored value (exact int used everywhere, F-B); other non-whole values refused.
+C2b	min_support	config.min_support	CFGW	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(min_support)	T-WHOLE(min_support)	-	-	route	yes	CHANGE: bool refused (X7) rc20: int subclass read by stored value (exact int used everywhere, F-B); other non-whole values refused.
+C2c	delta_threshold	config.delta_threshold	CFGW	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(delta_threshold)	T-WHOLE(delta_threshold)	-	-	route	yes	CHANGE: bool refused (X7) rc20: int subclass read by stored value (exact int used everywhere, F-B); other non-whole values refused.
+C2d	max_pattern_number	config.max_pattern_number	CFGW	Y	Y	Y	Y	-	W	-	T-CAP	T-WHOLE(max_pattern_number)	-	-	FAC_S:InterchangeError;FAC_E,SR,FS:TypeError	yes	existing _CAP_NOT_BOOL kept rc20: int subclass read by stored value (exact int used everywhere, F-B); other non-whole values refused.
+C2e	max_graph_size	config.max_graph_size	CFGW	Y	Y	Y	Y	-	W	-	T-BOOL-NUM(max_graph_size)	T-WHOLE(max_graph_size)	-	-	route	yes	CHANGE: bool refused (X7) rc20: int subclass read by stored value (exact int used everywhere, F-B); other non-whole values refused.
+C3	include_single_vertex, adjust_threshold, occurrences / collect_occurrences	config.*	B	Y	Y	Y	Y	-	B	-	-	-	-	-	route	yes	True/False accepted; other values by their truth, read ONCE in the settings snapshot; collect_occurrences accepted on every route (C-b); see C3b
+C3b	occurrences and collect_occurrences together	config.occurrences+collect_occurrences	ALIAS	Y	Y	Y	Y	-	B	-	-	T-ALIAS	-	-	route	yes	NEW (C-b): equal truth accepted; different refused; no precedence
+C4s	support_universe	config.support_universe	SPELL	Y	Y	Y	Y	-	X	-	-	FAC_S:T-SPELL;FAC_E,SR,FS:T-SPELL-T	-	-	FAC_S:InterchangeError;FAC_E,SR,FS:TypeError	yes	rc21: text by stored text; a known spelling compared with the run; an unknown text = T-SPELL (route class) on every route (NEW on FAC_E SR FS: was left to the compiled engine); not text = T-SPELL on FAC_S, T-SPELL-T (TypeError) elsewhere (existing)
+C4t	tie_rule	config.tie_rule	SPELL	Y	Y	Y	Y	-	X	-	-	FAC_S:T-SPELL;FAC_E,SR,FS:T-SPELL-T	-	-	FAC_S:InterchangeError;FAC_E,SR,FS:TypeError	yes	as C4s
+C5	label_scheme	config.label_scheme	SCHEME	Y	Y	Y	Y	-	-	T-SCH-DICT	-	T-SCH-ATTR	-	-	route	yes	rc21 D3(b): exactly the mine() contract (see header); refusals before any element is iterated; the scheme used for the token, the run comparison, the object ids and the written mining_parameters is the one normalized snapshot on every route; a scheme other than the run's = T-RUN-SET(label_scheme)
+C6	object_universe	config.object_universe	SEQ	L,T,Rg	L,T,Rg	L,T,Rg	L,T,Rg	-	W	T-SEQ-RG	-	-	-	-	route	yes	or None (left out); CHANGE: unsupported kinds refused without iteration
+C6e	object_universe (setting) member	config.object_universe[0]	CFGW	Y	Y	Y	Y	-	W	-	T-TF	T-WHOLE(object_universe)	T-NOTG	-1;BIG	route	yes	CHANGE: bool refused on every save route, streaming included (#5) rc20: members read once by stored value, in range, no repeats (T-REP), on every route (F-B).
+C7p	provenance (setting)	config.provenance	PROVSET	Y	Y	Y	Y	-	X	T-PROVSET	-	T-PROVSET	-	-	TypeError	yes	rc21: mine()'s rule: None or an exact dict of exact text to exact text, no NUL in a name (T-PROV-NUL, route class); NEW on FAC_S (was not read)
+C7o	object_id_scheme	config.object_id_scheme	OIDS	Y	Y	Y	Y	-	X	-	-	T-OIDS	-	-	TypeError	yes	rc21: mine()'s rule: None or exact text (None = ''); D3(d): compared with the run's (T-RUN-SET)
+L1	the file (load_result with graphs)	path	FILE	-	-	-	-	Y	-	-	-	T-FILE	-	-	route	yes	load route only (no save): a file the Python checks refuse = T-FILE before the engine; single route
+ORD	boundary order	(two defects)	ORDER	Y	Y	Y	Y	-	-	-	-	-	-	-	route	yes	rc21 #4 #7: the earlier boundary step's refusal wins; zero reads of the later inputs; zero compiled calls
+#
+# Route differences that remain (each documented in MANUAL, CHANGELOG and this file):
+#  O1  attributed graphs: saved by the streaming writer only; refused on FAC_E (sgpminer.save_result text), SR and FS. So, for
+#      attributed graphs, acceptance depends on SGP_MINER_SERIALIZER. No claim of serializer-independent acceptance is made for them.
+#  O2  fca.save: occurrence rows are checked for shape, whole-number positions, ranges and (dict rows) sources, then turned into
+#      pairs; one-to-one and embedding are not checked (the concept set recomputes occurrences from the graphs).
+#  O3  fca.load: Tier 1 (unchanged).
+#  MAP the documented Mapping extensions: on FAC (both serializers) a Mapping may stand for any dict of the result or for a graph
+#      (one call of items()), the result and record may also be protocol mappings, provenance and diagnostics may be any object
+#      with items(); the engine package's own interface (SR, FS, LG) takes dicts. Texts differ accordingly (T-MAP-M vs T-MAP).
+#  TOP the result or record that is not read as a mapping: FAC keeps the existing T-NOT-MAPPING text; SR and FS give T-MAP.
+#  OPT option C: on the loaded-result route a row whose labels or edges do not match gives "the supplied graphs do not match the
+#      saved result" on FAC_S, FAC_E and SR (X3).
+#  ERR the error class differs by interface (InterchangeError on FAC_S; sgpminer.Error elsewhere; T-CAP keeps TypeError on the
+#      engine package's routes). Texts are identical across routes except where listed here.
+#  CNT a record input_graphs count other than the number of graphs keeps each route's existing text.
+#  NAM not-text provenance or diagnostics names keep each route's existing refusal (unchanged; the reader takes a
+#      route-supplied stand-in for such a name and nothing else differs).
+#  UNK an unknown setting name: FAC_S keeps 'unknown configuration keys: ...' (InterchangeError); FAC_E, SR, FS give
+#      T-UNKNOWN-E (TypeError) before anything is read or made.
+#  Non-save routes (compute_intents, Miner.intents, fca.build, enumerate_frequent, pattern queries, maximal_elements,
+#  mine_by_group, mine()) are NOT under this contract and keep their rc18 behaviour (MANUAL "Known limitations").

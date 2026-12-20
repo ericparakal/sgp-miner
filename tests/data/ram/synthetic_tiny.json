@@ -1,0 +1,1 @@
+{"graphs":[{"edges":[[0,1,"seq"],[1,2,"seq"]],"id":"obj_0000","vertex_labels":["src","task","sink"]},{"edges":[[0,1,"sync"],[1,2,"sync"],[0,2,"sync"]],"id":"obj_0001","vertex_labels":["gate","gate","gate"]},{"edges":[[0,1,"alt"],[1,2,"alt"],[2,3,"alt"]],"id":"obj_0002","vertex_labels":["store","probe","store","probe"]}]}

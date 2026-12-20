@@ -1,0 +1,138 @@
+[
+ {
+  "name": "sci_bench_synth_150",
+  "family": "SGP-Miner",
+  "suite": "extended",
+  "args": [
+   "--in",
+   "@DATA@/synth_150.txt",
+   "--objects",
+   "150",
+   "--minsup",
+   "8"
+  ],
+  "reference": "scientific/bench_synth_150.json.gz",
+  "provenance": "Reference output of this engine on synthetic data, frozen as a regression expectation"
+ },
+ {
+  "name": "sci_bench_synth_300",
+  "family": "SGP-Miner",
+  "suite": "extended",
+  "args": [
+   "--in",
+   "@DATA@/synth_300.txt",
+   "--objects",
+   "300",
+   "--minsup",
+   "15"
+  ],
+  "reference": "scientific/bench_synth_300.json.gz",
+  "provenance": "Reference output of this engine on synthetic data, frozen as a regression expectation"
+ },
+ {
+  "name": "sci_bench_synth_600",
+  "family": "SGP-Miner",
+  "suite": "extended",
+  "args": [
+   "--in",
+   "@DATA@/synth_600.txt",
+   "--objects",
+   "600",
+   "--minsup",
+   "30",
+   "--tie",
+   "evict-all"
+  ],
+  "reference": "scientific/bench_synth_600.json.gz",
+  "provenance": "Reference output of this engine on synthetic data, frozen as a regression expectation"
+ },
+ {
+  "name": "sci_bench_tree_300",
+  "family": "SGP-Miner",
+  "suite": "extended",
+  "args": [
+   "--in",
+   "@DATA@/tree_300.txt",
+   "--objects",
+   "300",
+   "--minsup",
+   "15"
+  ],
+  "reference": "scientific/bench_tree_300.json.gz",
+  "provenance": "Reference output of this engine on synthetic data, frozen as a regression expectation"
+ },
+ {
+  "name": "sci_bench_ring_300",
+  "family": "SGP-Miner",
+  "suite": "extended",
+  "args": [
+   "--in",
+   "@DATA@/ring_300.txt",
+   "--objects",
+   "300",
+   "--minsup",
+   "15",
+   "--tie",
+   "evict-all"
+  ],
+  "reference": "scientific/bench_ring_300.json.gz",
+  "provenance": "Reference output of this engine on synthetic data, frozen as a regression expectation"
+ },
+ {
+  "name": "sci_bench_sym_200",
+  "family": "SGP-Miner",
+  "suite": "extended",
+  "args": [
+   "--in",
+   "@DATA@/sym_200.txt",
+   "--objects",
+   "200",
+   "--minsup",
+   "20",
+   "--tie",
+   "evict-all"
+  ],
+  "reference": "scientific/bench_sym_200.json.gz",
+  "provenance": "Reference output of this engine on synthetic data, frozen as a regression expectation"
+ },
+ {
+  "name": "alt_bench_synth_150",
+  "family": "SGP-Miner",
+  "suite": "core",
+  "args": [
+   "--in",
+   "@DATA@/synth_150.txt",
+   "--objects",
+   "149",
+   "--single-vertex",
+   "exclude",
+   "--support-universe",
+   "all",
+   "--tie",
+   "evict-all"
+  ],
+  "reference": "alternative/synth_150.json.gz",
+  "provenance": "Reference output of this engine on synthetic data with the three alternative settings given explicitly, frozen as a regression expectation",
+  "graph_patterns_reference": "graph_patterns/synth_150.json.gz"
+ },
+ {
+  "name": "alt_bench_synth_300",
+  "family": "SGP-Miner",
+  "suite": "core",
+  "args": [
+   "--in",
+   "@DATA@/synth_300.txt",
+   "--objects",
+   "299",
+   "--single-vertex",
+   "exclude",
+   "--support-universe",
+   "all",
+   "--tie",
+   "evict-all"
+  ],
+  "reference": "alternative/synth_300.json.gz",
+  "provenance": "Reference output of this engine on synthetic data with the three alternative settings given explicitly, frozen as a regression expectation",
+  "graph_patterns_reference": "graph_patterns/synth_300.json.gz"
+ }
+]

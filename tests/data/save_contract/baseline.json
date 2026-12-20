@@ -1,0 +1,1196 @@
+{
+"nosources": {
+"gp": 3,
+"graphs": [
+{
+"edges": [
+[
+0,
+1,
+"e"
+],
+[
+1,
+2,
+"e"
+]
+],
+"vertex_labels": [
+"C",
+"N",
+"O"
+]
+},
+{
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"vertex_labels": [
+"N",
+"O"
+]
+}
+],
+"loaded": {
+"arcs": [
+[
+0,
+1
+]
+],
+"graph_patterns": [
+{
+"canonical": "SGP1|n=1|m=0|V:1:C|E:",
+"edges": [],
+"extent": [
+0
+],
+"id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+"occurrences": [
+[
+0,
+[
+0
+]
+]
+],
+"vertex_labels": [
+"C"
+]
+},
+{
+"canonical": "SGP1|n=1|m=0|V:1:N|E:",
+"edges": [],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.e28c9fb1016b4f05b888ba21873300623224313f71de5f6a25420b250108c7fc",
+"occurrences": [
+[
+0,
+[
+1
+]
+],
+[
+1,
+[
+0
+]
+]
+],
+"vertex_labels": [
+"N"
+]
+},
+{
+"canonical": "SGP1|n=1|m=0|V:1:O|E:",
+"edges": [],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.577ec498592bd1a5f7567df4a318b108bc8ffd63602f7bb43f252095033b22de",
+"occurrences": [
+[
+0,
+[
+2
+]
+],
+[
+1,
+[
+1
+]
+]
+],
+"vertex_labels": [
+"O"
+]
+},
+{
+"canonical": "SGP1|n=2|m=1|V:1:C1:N|E:0-1:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"extent": [
+0
+],
+"id": "SGP1.raw.e8f13801afc560f5112a89e0df2139bed9e607fde9058750e46d335f520bc33e",
+"occurrences": [
+[
+0,
+[
+0,
+1
+]
+]
+],
+"vertex_labels": [
+"C",
+"N"
+]
+},
+{
+"canonical": "SGP1|n=2|m=1|V:1:N1:O|E:0-1:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.063fca04bd76eb2dae0798efb6425c89df987677abedb1d84c749e62dae09aba",
+"occurrences": [
+[
+0,
+[
+1,
+2
+]
+],
+[
+1,
+[
+0,
+1
+]
+]
+],
+"vertex_labels": [
+"N",
+"O"
+]
+},
+{
+"canonical": "SGP1|n=3|m=2|V:1:C1:N1:O|E:0-1:1:e;1-2:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+],
+[
+1,
+2,
+"e"
+]
+],
+"extent": [
+0
+],
+"id": "SGP1.raw.fb7a25ea860034898abc2255f777014023b4f1efcc9825c638ecd6231ed7d204",
+"occurrences": [
+[
+0,
+[
+0,
+1,
+2
+]
+]
+],
+"vertex_labels": [
+"C",
+"N",
+"O"
+]
+}
+],
+"object_id_method": "fallback:as-supplied-serialization",
+"object_stable_ids": [
+"SGPO1F.06654d293cf0277c21139fe08cb9c5ef2be8c59ff236fd7060c5bb9e57ff6e86",
+"SGPO1F.c07ea0b8569a945ce87bcf7c9d4ca68af108172d380d6a07b648d0130e072351"
+],
+"patterns": [
+{
+"delta": 1,
+"extent": [
+0,
+1
+],
+"support": 2
+},
+{
+"delta": 1,
+"extent": [
+0
+],
+"support": 1
+}
+],
+"record": {
+"diagnostics": {
+"canonical_form_requests": 21.0,
+"canonical_parent_tests": 6.0,
+"canonicalizations_performed": 9.0,
+"descriptors": 6.0,
+"descriptors_pruned_before_canonicalization": 0.0,
+"distinct_candidate_graphs": 9.0,
+"expansions": 6.0,
+"frequent_children": 3.0,
+"host_edges_filtered_by_edge_type": 0.0,
+"occurrences_stored": 4.0,
+"raw_extensions": 8.0
+},
+"effective_config": {
+"adjust_threshold": true,
+"backend": "track_a",
+"collect_occurrences": true,
+"delta_threshold": 1,
+"include_single_vertex": true,
+"label_scheme": {
+"definition": "v=[5:label];e=[5:label]",
+"edge_attributes": [
+"label"
+],
+"name": "raw",
+"token": "raw",
+"vertex_attributes": [
+"label"
+]
+},
+"max_graph_size": "-1",
+"max_pattern_number": 1000,
+"measure": "delta_stability",
+"min_support": 1,
+"object_id_scheme": "",
+"object_universe": [],
+"objects": 2,
+"support_universe": "scientific",
+"tie_rule": "fail-closed"
+},
+"engine_version": "SGP-Miner O10 (library boundary v1)",
+"final_threshold": 1,
+"input_graphs": 2,
+"label_scheme_definition": "v=[5:label];e=[5:label]",
+"label_scheme_token": "raw",
+"object_universe": [
+0,
+1
+],
+"objects": 2,
+"provenance": {},
+"wall_seconds": 8e-05
+}
+},
+"mined": {
+"arcs": [
+[
+0,
+1
+]
+],
+"graph_patterns": [
+{
+"canonical": "SGP1|n=1|m=0|V:1:C|E:",
+"edges": [],
+"extent": [
+0
+],
+"id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+"occurrences": [
+[
+0,
+[
+0
+]
+]
+],
+"vertex_labels": [
+"C"
+]
+},
+{
+"canonical": "SGP1|n=1|m=0|V:1:N|E:",
+"edges": [],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.e28c9fb1016b4f05b888ba21873300623224313f71de5f6a25420b250108c7fc",
+"occurrences": [
+[
+0,
+[
+1
+]
+],
+[
+1,
+[
+0
+]
+]
+],
+"vertex_labels": [
+"N"
+]
+},
+{
+"canonical": "SGP1|n=1|m=0|V:1:O|E:",
+"edges": [],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.577ec498592bd1a5f7567df4a318b108bc8ffd63602f7bb43f252095033b22de",
+"occurrences": [
+[
+0,
+[
+2
+]
+],
+[
+1,
+[
+1
+]
+]
+],
+"vertex_labels": [
+"O"
+]
+},
+{
+"canonical": "SGP1|n=2|m=1|V:1:C1:N|E:0-1:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"extent": [
+0
+],
+"id": "SGP1.raw.e8f13801afc560f5112a89e0df2139bed9e607fde9058750e46d335f520bc33e",
+"occurrences": [
+[
+0,
+[
+0,
+1
+]
+]
+],
+"vertex_labels": [
+"C",
+"N"
+]
+},
+{
+"canonical": "SGP1|n=2|m=1|V:1:N1:O|E:0-1:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.063fca04bd76eb2dae0798efb6425c89df987677abedb1d84c749e62dae09aba",
+"occurrences": [
+[
+0,
+[
+1,
+2
+]
+],
+[
+1,
+[
+0,
+1
+]
+]
+],
+"vertex_labels": [
+"N",
+"O"
+]
+},
+{
+"canonical": "SGP1|n=3|m=2|V:1:C1:N1:O|E:0-1:1:e;1-2:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+],
+[
+1,
+2,
+"e"
+]
+],
+"extent": [
+0
+],
+"id": "SGP1.raw.fb7a25ea860034898abc2255f777014023b4f1efcc9825c638ecd6231ed7d204",
+"occurrences": [
+[
+0,
+[
+0,
+1,
+2
+]
+]
+],
+"vertex_labels": [
+"C",
+"N",
+"O"
+]
+}
+],
+"patterns": [
+{
+"delta": 1,
+"extent": [
+0,
+1
+],
+"support": 2
+},
+{
+"delta": 1,
+"extent": [
+0
+],
+"support": 1
+}
+],
+"record": {
+"diagnostics": {
+"canonical_form_requests": 21.0,
+"canonical_parent_tests": 6.0,
+"canonicalizations_performed": 9.0,
+"descriptors": 6.0,
+"descriptors_pruned_before_canonicalization": 0.0,
+"distinct_candidate_graphs": 9.0,
+"expansions": 6.0,
+"frequent_children": 3.0,
+"host_edges_filtered_by_edge_type": 0.0,
+"occurrences_stored": 4.0,
+"raw_extensions": 8.0
+},
+"effective_config": {
+"adjust_threshold": true,
+"backend": "track_a",
+"collect_occurrences": true,
+"delta_threshold": 1,
+"include_single_vertex": true,
+"label_scheme": {
+"definition": "v=[5:label];e=[5:label]",
+"edge_attributes": [
+"label"
+],
+"name": "raw",
+"token": "raw",
+"vertex_attributes": [
+"label"
+]
+},
+"max_graph_size": "-1",
+"max_pattern_number": 1000,
+"measure": "delta_stability",
+"min_support": 1,
+"object_id_scheme": "",
+"object_universe": [],
+"objects": 2,
+"support_universe": "scientific",
+"tie_rule": "fail-closed"
+},
+"engine_version": "SGP-Miner O10 (library boundary v1)",
+"final_threshold": 1,
+"input_graphs": 2,
+"input_graphs_sha256": "a8879f5f673cf3146e560d19411143fabb4ae7301b96db631de0ecbda03361a4",
+"label_scheme_definition": "v=[5:label];e=[5:label]",
+"label_scheme_token": "raw",
+"object_universe": [
+0,
+1
+],
+"objects": 2,
+"provenance": {},
+"wall_seconds": 7.9619e-05
+}
+},
+"row": 0,
+"saved_text": "{\"content_sha256\":\"6841d8df4b126ebaafc5b774d9ca126fe830642b0064cf27adc79dfe1e7ef3ea\",\"engine_version\":\"SGP-Miner O10 (library boundary v1)\",\"format\":\"sgpminer-interchange\",\"format_version\":\"1.0\",\"kind\":\"mining-result\",\"mining_parameters\":{\"adjust_threshold\":true,\"backend\":\"track_a\",\"collect_occurrences\":true,\"delta_threshold\":1,\"include_single_vertex\":true,\"label_scheme\":{\"definition\":\"v=[5:label];e=[5:label]\",\"edge_attributes\":[\"label\"],\"name\":\"raw\",\"token\":\"raw\",\"vertex_attributes\":[\"label\"]},\"max_graph_size\":\"-1\",\"max_pattern_number\":1000,\"measure\":\"delta_stability\",\"min_support\":1,\"object_id_scheme\":\"\",\"object_universe\":[],\"objects\":2,\"support_universe\":\"scientific\",\"tie_rule\":\"fail-closed\"},\"non_scientific\":{\"diagnostics\":{\"canonical_form_requests\":\"21.000000\",\"canonical_parent_tests\":\"6.000000\",\"canonicalizations_performed\":\"9.000000\",\"descriptors\":\"6.000000\",\"descriptors_pruned_before_canonicalization\":\"0.000000\",\"distinct_candidate_graphs\":\"9.000000\",\"expansions\":\"6.000000\",\"frequent_children\":\"3.000000\",\"host_edges_filtered_by_edge_type\":\"0.000000\",\"occurrences_stored\":\"4.000000\",\"raw_extensions\":\"8.000000\"},\"wall_seconds\":\"0.000080\"},\"provenance\":{},\"scientific\":{\"arcs\":[[0,1]],\"final_threshold\":1,\"graph_patterns\":[{\"canonical\":\"SGP1|n=1|m=0|V:1:C|E:\",\"edges\":[],\"extent\":[0],\"id\":\"SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed\",\"occurrences\":[{\"graph\":0,\"host_source\":[],\"host_vertex\":[0]}],\"vertex_labels\":[\"C\"]},{\"canonical\":\"SGP1|n=1|m=0|V:1:N|E:\",\"edges\":[],\"extent\":[0,1],\"id\":\"SGP1.raw.e28c9fb1016b4f05b888ba21873300623224313f71de5f6a25420b250108c7fc\",\"occurrences\":[{\"graph\":0,\"host_source\":[],\"host_vertex\":[1]},{\"graph\":1,\"host_source\":[],\"host_vertex\":[0]}],\"vertex_labels\":[\"N\"]},{\"canonical\":\"SGP1|n=1|m=0|V:1:O|E:\",\"edges\":[],\"extent\":[0,1],\"id\":\"SGP1.raw.577ec498592bd1a5f7567df4a318b108bc8ffd63602f7bb43f252095033b22de\",\"occurrences\":[{\"graph\":0,\"host_source\":[],\"host_vertex\":[2]},{\"graph\":1,\"host_source\":[],\"host_vertex\":[1]}],\"vertex_labels\":[\"O\"]},{\"canonical\":\"SGP1|n=2|m=1|V:1:C1:N|E:0-1:1:e;\",\"edges\":[[0,1,\"e\"]],\"extent\":[0],\"id\":\"SGP1.raw.e8f13801afc560f5112a89e0df2139bed9e607fde9058750e46d335f520bc33e\",\"occurrences\":[{\"graph\":0,\"host_source\":[],\"host_vertex\":[0,1]}],\"vertex_labels\":[\"C\",\"N\"]},{\"canonical\":\"SGP1|n=2|m=1|V:1:N1:O|E:0-1:1:e;\",\"edges\":[[0,1,\"e\"]],\"extent\":[0,1],\"id\":\"SGP1.raw.063fca04bd76eb2dae0798efb6425c89df987677abedb1d84c749e62dae09aba\",\"occurrences\":[{\"graph\":0,\"host_source\":[],\"host_vertex\":[1,2]},{\"graph\":1,\"host_source\":[],\"host_vertex\":[0,1]}],\"vertex_labels\":[\"N\",\"O\"]},{\"canonical\":\"SGP1|n=3|m=2|V:1:C1:N1:O|E:0-1:1:e;1-2:1:e;\",\"edges\":[[0,1,\"e\"],[1,2,\"e\"]],\"extent\":[0],\"id\":\"SGP1.raw.fb7a25ea860034898abc2255f777014023b4f1efcc9825c638ecd6231ed7d204\",\"occurrences\":[{\"graph\":0,\"host_source\":[],\"host_vertex\":[0,1,2]}],\"vertex_labels\":[\"C\",\"N\",\"O\"]}],\"occurrences_collected\":true,\"patterns\":[{\"delta\":1,\"extent\":[0,1]},{\"delta\":1,\"extent\":[0]}]},\"semantic_versions\":{\"backend\":\"track_a\",\"concept_ids\":\"SGPD1/SGPI1/SGPE1/SGPU1\",\"graph_contract\":\"GC1\",\"measure\":\"delta_stability\",\"object_ids\":\"SGPO1A/SGPO1F\",\"pattern_id\":\"SGP1\"},\"universe\":{\"input_graph_count\":2,\"object_id_method\":\"fallback:as-supplied-serialization\",\"object_stable_ids\":[\"SGPO1F.06654d293cf0277c21139fe08cb9c5ef2be8c59ff236fd7060c5bb9e57ff6e86\",\"SGPO1F.c07ea0b8569a945ce87bcf7c9d4ca68af108172d380d6a07b648d0130e072351\"],\"object_universe\":[0,1],\"object_universe_id\":\"SGPU1.0d52763b9eb444fc728f1c7fc61aeac9288126042efcd6c30acd6132fb071d65\",\"objects\":2,\"support_universe\":\"scientific\"}}\n"
+},
+"settings": {
+"delta_threshold": 1,
+"label_scheme": {
+"edge_attributes": [
+"label"
+],
+"name": "raw",
+"vertex_attributes": [
+"label"
+]
+},
+"max_pattern_number": 1000,
+"min_support": 1,
+"occurrences": true
+},
+"sources": {
+"gp": 3,
+"graphs": [
+{
+"edges": [
+[
+0,
+1,
+"e"
+],
+[
+1,
+2,
+"e"
+]
+],
+"vertex_labels": [
+"C",
+"N",
+"O"
+],
+"vertex_sources": [
+"c0",
+"n0",
+"o0"
+]
+},
+{
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"vertex_labels": [
+"N",
+"O"
+],
+"vertex_sources": [
+"n1",
+"o1"
+]
+}
+],
+"loaded": {
+"arcs": [
+[
+0,
+1
+]
+],
+"graph_patterns": [
+{
+"canonical": "SGP1|n=1|m=0|V:1:C|E:",
+"edges": [],
+"extent": [
+0
+],
+"id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+"occurrence_sources": [
+[
+"c0"
+]
+],
+"occurrences": [
+[
+0,
+[
+0
+]
+]
+],
+"vertex_labels": [
+"C"
+]
+},
+{
+"canonical": "SGP1|n=1|m=0|V:1:N|E:",
+"edges": [],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.e28c9fb1016b4f05b888ba21873300623224313f71de5f6a25420b250108c7fc",
+"occurrence_sources": [
+[
+"n0"
+],
+[
+"n1"
+]
+],
+"occurrences": [
+[
+0,
+[
+1
+]
+],
+[
+1,
+[
+0
+]
+]
+],
+"vertex_labels": [
+"N"
+]
+},
+{
+"canonical": "SGP1|n=1|m=0|V:1:O|E:",
+"edges": [],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.577ec498592bd1a5f7567df4a318b108bc8ffd63602f7bb43f252095033b22de",
+"occurrence_sources": [
+[
+"o0"
+],
+[
+"o1"
+]
+],
+"occurrences": [
+[
+0,
+[
+2
+]
+],
+[
+1,
+[
+1
+]
+]
+],
+"vertex_labels": [
+"O"
+]
+},
+{
+"canonical": "SGP1|n=2|m=1|V:1:C1:N|E:0-1:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"extent": [
+0
+],
+"id": "SGP1.raw.e8f13801afc560f5112a89e0df2139bed9e607fde9058750e46d335f520bc33e",
+"occurrence_sources": [
+[
+"c0",
+"n0"
+]
+],
+"occurrences": [
+[
+0,
+[
+0,
+1
+]
+]
+],
+"vertex_labels": [
+"C",
+"N"
+]
+},
+{
+"canonical": "SGP1|n=2|m=1|V:1:N1:O|E:0-1:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.063fca04bd76eb2dae0798efb6425c89df987677abedb1d84c749e62dae09aba",
+"occurrence_sources": [
+[
+"n0",
+"o0"
+],
+[
+"n1",
+"o1"
+]
+],
+"occurrences": [
+[
+0,
+[
+1,
+2
+]
+],
+[
+1,
+[
+0,
+1
+]
+]
+],
+"vertex_labels": [
+"N",
+"O"
+]
+},
+{
+"canonical": "SGP1|n=3|m=2|V:1:C1:N1:O|E:0-1:1:e;1-2:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+],
+[
+1,
+2,
+"e"
+]
+],
+"extent": [
+0
+],
+"id": "SGP1.raw.fb7a25ea860034898abc2255f777014023b4f1efcc9825c638ecd6231ed7d204",
+"occurrence_sources": [
+[
+"c0",
+"n0",
+"o0"
+]
+],
+"occurrences": [
+[
+0,
+[
+0,
+1,
+2
+]
+]
+],
+"vertex_labels": [
+"C",
+"N",
+"O"
+]
+}
+],
+"object_id_method": "fallback:as-supplied-serialization",
+"object_stable_ids": [
+"SGPO1F.06654d293cf0277c21139fe08cb9c5ef2be8c59ff236fd7060c5bb9e57ff6e86",
+"SGPO1F.c07ea0b8569a945ce87bcf7c9d4ca68af108172d380d6a07b648d0130e072351"
+],
+"patterns": [
+{
+"delta": 1,
+"extent": [
+0,
+1
+],
+"support": 2
+},
+{
+"delta": 1,
+"extent": [
+0
+],
+"support": 1
+}
+],
+"record": {
+"diagnostics": {
+"canonical_form_requests": 21.0,
+"canonical_parent_tests": 6.0,
+"canonicalizations_performed": 9.0,
+"descriptors": 6.0,
+"descriptors_pruned_before_canonicalization": 0.0,
+"distinct_candidate_graphs": 9.0,
+"expansions": 6.0,
+"frequent_children": 3.0,
+"host_edges_filtered_by_edge_type": 0.0,
+"occurrences_stored": 4.0,
+"raw_extensions": 8.0
+},
+"effective_config": {
+"adjust_threshold": true,
+"backend": "track_a",
+"collect_occurrences": true,
+"delta_threshold": 1,
+"include_single_vertex": true,
+"label_scheme": {
+"definition": "v=[5:label];e=[5:label]",
+"edge_attributes": [
+"label"
+],
+"name": "raw",
+"token": "raw",
+"vertex_attributes": [
+"label"
+]
+},
+"max_graph_size": "-1",
+"max_pattern_number": 1000,
+"measure": "delta_stability",
+"min_support": 1,
+"object_id_scheme": "",
+"object_universe": [],
+"objects": 2,
+"support_universe": "scientific",
+"tie_rule": "fail-closed"
+},
+"engine_version": "SGP-Miner O10 (library boundary v1)",
+"final_threshold": 1,
+"input_graphs": 2,
+"label_scheme_definition": "v=[5:label];e=[5:label]",
+"label_scheme_token": "raw",
+"object_universe": [
+0,
+1
+],
+"objects": 2,
+"provenance": {},
+"wall_seconds": 0.000104
+}
+},
+"mined": {
+"arcs": [
+[
+0,
+1
+]
+],
+"graph_patterns": [
+{
+"canonical": "SGP1|n=1|m=0|V:1:C|E:",
+"edges": [],
+"extent": [
+0
+],
+"id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+"occurrence_sources": [
+[
+"c0"
+]
+],
+"occurrences": [
+[
+0,
+[
+0
+]
+]
+],
+"vertex_labels": [
+"C"
+]
+},
+{
+"canonical": "SGP1|n=1|m=0|V:1:N|E:",
+"edges": [],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.e28c9fb1016b4f05b888ba21873300623224313f71de5f6a25420b250108c7fc",
+"occurrence_sources": [
+[
+"n0"
+],
+[
+"n1"
+]
+],
+"occurrences": [
+[
+0,
+[
+1
+]
+],
+[
+1,
+[
+0
+]
+]
+],
+"vertex_labels": [
+"N"
+]
+},
+{
+"canonical": "SGP1|n=1|m=0|V:1:O|E:",
+"edges": [],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.577ec498592bd1a5f7567df4a318b108bc8ffd63602f7bb43f252095033b22de",
+"occurrence_sources": [
+[
+"o0"
+],
+[
+"o1"
+]
+],
+"occurrences": [
+[
+0,
+[
+2
+]
+],
+[
+1,
+[
+1
+]
+]
+],
+"vertex_labels": [
+"O"
+]
+},
+{
+"canonical": "SGP1|n=2|m=1|V:1:C1:N|E:0-1:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"extent": [
+0
+],
+"id": "SGP1.raw.e8f13801afc560f5112a89e0df2139bed9e607fde9058750e46d335f520bc33e",
+"occurrence_sources": [
+[
+"c0",
+"n0"
+]
+],
+"occurrences": [
+[
+0,
+[
+0,
+1
+]
+]
+],
+"vertex_labels": [
+"C",
+"N"
+]
+},
+{
+"canonical": "SGP1|n=2|m=1|V:1:N1:O|E:0-1:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+]
+],
+"extent": [
+0,
+1
+],
+"id": "SGP1.raw.063fca04bd76eb2dae0798efb6425c89df987677abedb1d84c749e62dae09aba",
+"occurrence_sources": [
+[
+"n0",
+"o0"
+],
+[
+"n1",
+"o1"
+]
+],
+"occurrences": [
+[
+0,
+[
+1,
+2
+]
+],
+[
+1,
+[
+0,
+1
+]
+]
+],
+"vertex_labels": [
+"N",
+"O"
+]
+},
+{
+"canonical": "SGP1|n=3|m=2|V:1:C1:N1:O|E:0-1:1:e;1-2:1:e;",
+"edges": [
+[
+0,
+1,
+"e"
+],
+[
+1,
+2,
+"e"
+]
+],
+"extent": [
+0
+],
+"id": "SGP1.raw.fb7a25ea860034898abc2255f777014023b4f1efcc9825c638ecd6231ed7d204",
+"occurrence_sources": [
+[
+"c0",
+"n0",
+"o0"
+]
+],
+"occurrences": [
+[
+0,
+[
+0,
+1,
+2
+]
+]
+],
+"vertex_labels": [
+"C",
+"N",
+"O"
+]
+}
+],
+"patterns": [
+{
+"delta": 1,
+"extent": [
+0,
+1
+],
+"support": 2
+},
+{
+"delta": 1,
+"extent": [
+0
+],
+"support": 1
+}
+],
+"record": {
+"diagnostics": {
+"canonical_form_requests": 21.0,
+"canonical_parent_tests": 6.0,
+"canonicalizations_performed": 9.0,
+"descriptors": 6.0,
+"descriptors_pruned_before_canonicalization": 0.0,
+"distinct_candidate_graphs": 9.0,
+"expansions": 6.0,
+"frequent_children": 3.0,
+"host_edges_filtered_by_edge_type": 0.0,
+"occurrences_stored": 4.0,
+"raw_extensions": 8.0
+},
+"effective_config": {
+"adjust_threshold": true,
+"backend": "track_a",
+"collect_occurrences": true,
+"delta_threshold": 1,
+"include_single_vertex": true,
+"label_scheme": {
+"definition": "v=[5:label];e=[5:label]",
+"edge_attributes": [
+"label"
+],
+"name": "raw",
+"token": "raw",
+"vertex_attributes": [
+"label"
+]
+},
+"max_graph_size": "-1",
+"max_pattern_number": 1000,
+"measure": "delta_stability",
+"min_support": 1,
+"object_id_scheme": "",
+"object_universe": [],
+"objects": 2,
+"support_universe": "scientific",
+"tie_rule": "fail-closed"
+},
+"engine_version": "SGP-Miner O10 (library boundary v1)",
+"final_threshold": 1,
+"input_graphs": 2,
+"input_graphs_sha256": "331d10f9d83587fe306cc09654ab2052ecea613afe51817181a4543756739f5d",
+"label_scheme_definition": "v=[5:label];e=[5:label]",
+"label_scheme_token": "raw",
+"object_universe": [
+0,
+1
+],
+"objects": 2,
+"provenance": {},
+"wall_seconds": 0.000103901
+}
+},
+"row": 0,
+"saved_text": "{\"content_sha256\":\"d0972a5fe919c76c3441a4c42e2c8b8e540a52e1eaf6536fd805e61c86ed5c41\",\"engine_version\":\"SGP-Miner O10 (library boundary v1)\",\"format\":\"sgpminer-interchange\",\"format_version\":\"1.0\",\"kind\":\"mining-result\",\"mining_parameters\":{\"adjust_threshold\":true,\"backend\":\"track_a\",\"collect_occurrences\":true,\"delta_threshold\":1,\"include_single_vertex\":true,\"label_scheme\":{\"definition\":\"v=[5:label];e=[5:label]\",\"edge_attributes\":[\"label\"],\"name\":\"raw\",\"token\":\"raw\",\"vertex_attributes\":[\"label\"]},\"max_graph_size\":\"-1\",\"max_pattern_number\":1000,\"measure\":\"delta_stability\",\"min_support\":1,\"object_id_scheme\":\"\",\"object_universe\":[],\"objects\":2,\"support_universe\":\"scientific\",\"tie_rule\":\"fail-closed\"},\"non_scientific\":{\"diagnostics\":{\"canonical_form_requests\":\"21.000000\",\"canonical_parent_tests\":\"6.000000\",\"canonicalizations_performed\":\"9.000000\",\"descriptors\":\"6.000000\",\"descriptors_pruned_before_canonicalization\":\"0.000000\",\"distinct_candidate_graphs\":\"9.000000\",\"expansions\":\"6.000000\",\"frequent_children\":\"3.000000\",\"host_edges_filtered_by_edge_type\":\"0.000000\",\"occurrences_stored\":\"4.000000\",\"raw_extensions\":\"8.000000\"},\"wall_seconds\":\"0.000104\"},\"provenance\":{},\"scientific\":{\"arcs\":[[0,1]],\"final_threshold\":1,\"graph_patterns\":[{\"canonical\":\"SGP1|n=1|m=0|V:1:C|E:\",\"edges\":[],\"extent\":[0],\"id\":\"SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed\",\"occurrences\":[{\"graph\":0,\"host_source\":[\"c0\"],\"host_vertex\":[0]}],\"vertex_labels\":[\"C\"]},{\"canonical\":\"SGP1|n=1|m=0|V:1:N|E:\",\"edges\":[],\"extent\":[0,1],\"id\":\"SGP1.raw.e28c9fb1016b4f05b888ba21873300623224313f71de5f6a25420b250108c7fc\",\"occurrences\":[{\"graph\":0,\"host_source\":[\"n0\"],\"host_vertex\":[1]},{\"graph\":1,\"host_source\":[\"n1\"],\"host_vertex\":[0]}],\"vertex_labels\":[\"N\"]},{\"canonical\":\"SGP1|n=1|m=0|V:1:O|E:\",\"edges\":[],\"extent\":[0,1],\"id\":\"SGP1.raw.577ec498592bd1a5f7567df4a318b108bc8ffd63602f7bb43f252095033b22de\",\"occurrences\":[{\"graph\":0,\"host_source\":[\"o0\"],\"host_vertex\":[2]},{\"graph\":1,\"host_source\":[\"o1\"],\"host_vertex\":[1]}],\"vertex_labels\":[\"O\"]},{\"canonical\":\"SGP1|n=2|m=1|V:1:C1:N|E:0-1:1:e;\",\"edges\":[[0,1,\"e\"]],\"extent\":[0],\"id\":\"SGP1.raw.e8f13801afc560f5112a89e0df2139bed9e607fde9058750e46d335f520bc33e\",\"occurrences\":[{\"graph\":0,\"host_source\":[\"c0\",\"n0\"],\"host_vertex\":[0,1]}],\"vertex_labels\":[\"C\",\"N\"]},{\"canonical\":\"SGP1|n=2|m=1|V:1:N1:O|E:0-1:1:e;\",\"edges\":[[0,1,\"e\"]],\"extent\":[0,1],\"id\":\"SGP1.raw.063fca04bd76eb2dae0798efb6425c89df987677abedb1d84c749e62dae09aba\",\"occurrences\":[{\"graph\":0,\"host_source\":[\"n0\",\"o0\"],\"host_vertex\":[1,2]},{\"graph\":1,\"host_source\":[\"n1\",\"o1\"],\"host_vertex\":[0,1]}],\"vertex_labels\":[\"N\",\"O\"]},{\"canonical\":\"SGP1|n=3|m=2|V:1:C1:N1:O|E:0-1:1:e;1-2:1:e;\",\"edges\":[[0,1,\"e\"],[1,2,\"e\"]],\"extent\":[0],\"id\":\"SGP1.raw.fb7a25ea860034898abc2255f777014023b4f1efcc9825c638ecd6231ed7d204\",\"occurrences\":[{\"graph\":0,\"host_source\":[\"c0\",\"n0\",\"o0\"],\"host_vertex\":[0,1,2]}],\"vertex_labels\":[\"C\",\"N\",\"O\"]}],\"occurrences_collected\":true,\"patterns\":[{\"delta\":1,\"extent\":[0,1]},{\"delta\":1,\"extent\":[0]}]},\"semantic_versions\":{\"backend\":\"track_a\",\"concept_ids\":\"SGPD1/SGPI1/SGPE1/SGPU1\",\"graph_contract\":\"GC1\",\"measure\":\"delta_stability\",\"object_ids\":\"SGPO1A/SGPO1F\",\"pattern_id\":\"SGP1\"},\"universe\":{\"input_graph_count\":2,\"object_id_method\":\"fallback:as-supplied-serialization\",\"object_stable_ids\":[\"SGPO1F.06654d293cf0277c21139fe08cb9c5ef2be8c59ff236fd7060c5bb9e57ff6e86\",\"SGPO1F.c07ea0b8569a945ce87bcf7c9d4ca68af108172d380d6a07b648d0130e072351\"],\"object_universe\":[0,1],\"object_universe_id\":\"SGPU1.0d52763b9eb444fc728f1c7fc61aeac9288126042efcd6c30acd6132fb071d65\",\"objects\":2,\"support_universe\":\"scientific\"}}\n"
+}
+}

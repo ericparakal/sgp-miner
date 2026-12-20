@@ -1,0 +1,6574 @@
+{
+ "files": [
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "all_default_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "9e85b0ec20af5958d12201f23ceaf125ff9ed0522321fa2d21fd6579dd4f7627"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "all_default_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "f152542790e43da7f53abb7812b79cb834cd1f0b6aab12f2a2c959af423c0612"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "all_default_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "9e85b0ec20af5958d12201f23ceaf125ff9ed0522321fa2d21fd6579dd4f7627"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "all_default_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "f152542790e43da7f53abb7812b79cb834cd1f0b6aab12f2a2c959af423c0612"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "all_three_settings_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 4,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    }
+   ],
+   "sha256": "f186e94f87a8fb81c721464a0c231213f93a80e0b8c13671fab05ee9f9601492"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "all_three_settings_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 4,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    }
+   ],
+   "sha256": "5b8d27bb223a9dae52a0ebee27225fd846a8051823453f7397c376aacf252e0d"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "all_three_settings_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 4,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    }
+   ],
+   "sha256": "f186e94f87a8fb81c721464a0c231213f93a80e0b8c13671fab05ee9f9601492"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "all_three_settings_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 4,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    }
+   ],
+   "sha256": "5b8d27bb223a9dae52a0ebee27225fd846a8051823453f7397c376aacf252e0d"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "all_all_fail_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "584b158fa66759669e855469bfca22c62e75a89c0a0cc093ba4d5bc7be28c345"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "all_all_fail_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "e99d36b9864765b451b1db1bae325c1d69a9c8c236e7d24c710de3f33cbfdfc7"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "all_all_fail_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "584b158fa66759669e855469bfca22c62e75a89c0a0cc093ba4d5bc7be28c345"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "all_all_fail_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "e99d36b9864765b451b1db1bae325c1d69a9c8c236e7d24c710de3f33cbfdfc7"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "all_scientific_evict_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "7bf960cd61d5c0d8559bd0a4cd34737eb2f30df36f229e770df378e10bd807bb"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "all_scientific_evict_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "ad67cf3be889743e65c2148a8f692e627d1d35d8bb6186bc4cc614674297b211"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "all_scientific_evict_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "7bf960cd61d5c0d8559bd0a4cd34737eb2f30df36f229e770df378e10bd807bb"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "all_scientific_evict_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support": 5
+    },
+    {
+     "delta": 3,
+     "extent": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "support": 4
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "ad67cf3be889743e65c2148a8f692e627d1d35d8bb6186bc4cc614674297b211"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "first3_default_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "7aaafd35a4c2738a112b0f2e8a07266458a9c42ced2e9f3fde962414a49e0135"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "first3_default_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "ecf17d36a38a525ace7cefb052dee622436c934f37f2f462ffce7064a3cb4a24"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "first3_default_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "7aaafd35a4c2738a112b0f2e8a07266458a9c42ced2e9f3fde962414a49e0135"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "first3_default_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "ecf17d36a38a525ace7cefb052dee622436c934f37f2f462ffce7064a3cb4a24"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "first3_three_settings_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "ebc458feb3c2b3cca221752dca2686da3d53bf82e4d9c07761c30c22f143b271"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "first3_three_settings_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "33cd225a103d527a53764bbd808d79ac43a481bfa39fe706939179617c4682c3"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "first3_three_settings_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "ebc458feb3c2b3cca221752dca2686da3d53bf82e4d9c07761c30c22f143b271"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "first3_three_settings_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "33cd225a103d527a53764bbd808d79ac43a481bfa39fe706939179617c4682c3"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "first3_all_fail_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "658dc0d466ae53b7be4a081e18d69cee7e91cbcbe04e8c84355edf2ab22dbc3f"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "first3_all_fail_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "ab6a2491c9a8424d25759d096076a0539072308cac1146b4ddfa3c60121df9af"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "first3_all_fail_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "658dc0d466ae53b7be4a081e18d69cee7e91cbcbe04e8c84355edf2ab22dbc3f"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "first3_all_fail_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "ab6a2491c9a8424d25759d096076a0539072308cac1146b4ddfa3c60121df9af"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "first3_scientific_evict_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "106e519efad5c5a330aa552ab67a531caad26027ec9bdb46bed15fff3aa67ed4"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "first3_scientific_evict_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "a90edc614b501ce9c3f9ab6d288ff2305af7241f034f3f6611aa77d27ff8044f"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "first3_scientific_evict_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "106e519efad5c5a330aa552ab67a531caad26027ec9bdb46bed15fff3aa67ed4"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [],
+    "objects": 3,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "first3_scientific_evict_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      0,
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      0,
+      1
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    0,
+    1,
+    2
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1,
+      2
+     ],
+     "support": 3
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      1
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0,
+      2
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      0
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "a90edc614b501ce9c3f9ab6d288ff2305af7241f034f3f6611aa77d27ff8044f"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 0,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "list_default_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "9c3e4c3c67959e74e2176def27ca13c3fd6fd9a5b6462c841ef8ccbd2995e5de"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 0,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "list_default_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "bd5206f808d6d00591333857c18be96dafb3f29ce5e3867ff913b8a3e28cbb8e"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "list_default_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "8fb7795dc28eb2183acb47cc805c915cafc80df08068d968ea00b20676d331c4"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "fail-closed"
+   },
+   "file": "list_default_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "915cbc8c52ac7669c9092b6241c57114f6cd50bb4d7f1aaa50fe91db8b681d80"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 0,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "list_three_settings_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "a9503e68995ad07acc119ef8e9f5152e28bfaf294172174057f05deef4cf3986"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 0,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "list_three_settings_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "8c361cf039ea582b177b3c21f04592dfff1f58a49b4a39f74535eb9d2f8b5418"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "list_three_settings_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "c7fac01f9ba5c5645f07f134499973967fb20007ab715d3af6c2a1952fbf8abb"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": false,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "list_three_settings_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "13e67b78829a1471a50caff5f52f22e783d8609e9dc813acef6daf0dece2314e"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 0,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "list_all_fail_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      2
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "a6d674c29d64e095ffff0d831c2d3d6c13ae976657bd2b6f80c591a323f41d0d"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 0,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "list_all_fail_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      2
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "b850711ec975c31ffffa210fd199c55d23b9b6ac55b14b0feeb5dcde81066a64"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "list_all_fail_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      2
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "0b8434e9c0c6a9ee12a8c820513deafea21fd37fb9d2d47cb7e1b0e50dc2255c"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 5,
+    "support_universe": "all-transactions",
+    "tie_rule": "fail-closed"
+   },
+   "file": "list_all_fail_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:C|E:",
+     "edges": [],
+     "extent": [
+      2
+     ],
+     "id": "SGP1.raw.ebc10afc823559a6ace0c613c87d786e33a8deba5ce8ea0ee92906d79d9f8eed",
+     "vertex_labels": [
+      "C"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    },
+    {
+     "delta": 1,
+     "extent": [
+      2
+     ],
+     "support": 1
+    }
+   ],
+   "sha256": "3355d94119a107a4b712d28942e1c967b5ab0785be0c402dc42fcaac11730d70"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 0,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "list_scientific_evict_engine.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "30c957154c9a53f04b88286448d45100ac04513bf139d1b3ef38dcc6d3908413"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 0,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "list_scientific_evict_engine.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "ef94bd929e7c4352ca66eca727fe67507078cd953b5a4a30ca3aba77317e4903"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "list_scientific_evict_streaming.json",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "7d3f0db1af11986c91d3997a16cbd8d3139ca45f93951c1734813600edd509db"
+  },
+  {
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "effective_config": {
+    "adjust_threshold": true,
+    "backend": "track_a",
+    "collect_occurrences": false,
+    "delta_threshold": 1,
+    "include_single_vertex": true,
+    "label_scheme": {
+     "definition": "v=[5:label];e=[5:label]",
+     "edge_attributes": [
+      "label"
+     ],
+     "name": "raw",
+     "token": "raw",
+     "vertex_attributes": [
+      "label"
+     ]
+    },
+    "max_graph_size": "-1",
+    "max_pattern_number": 1000,
+    "measure": "delta_stability",
+    "min_support": 2,
+    "object_id_scheme": "",
+    "object_universe": [
+     1,
+     2,
+     4
+    ],
+    "objects": 5,
+    "support_universe": "scientific",
+    "tie_rule": "evict-all-tied"
+   },
+   "file": "list_scientific_evict_streaming.json.gz",
+   "final_threshold": 1,
+   "graph_patterns": [
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:A|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.36ea6e77fb4dfd678a0c5c2dc86b74ee19c23d81bcf8c91a55369601b63227c6",
+     "vertex_labels": [
+      "A"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=1|m=0|V:1:B|E:",
+     "edges": [],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.07146200e289d013a427ac3a1639fb170e45ce39e9137f23a8b2884a2352ed10",
+     "vertex_labels": [
+      "B"
+     ]
+    },
+    {
+     "canonical": "SGP1|n=2|m=1|V:1:A1:B|E:0-1:1:e;",
+     "edges": [
+      [
+       0,
+       1,
+       "e"
+      ]
+     ],
+     "extent": [
+      1,
+      4
+     ],
+     "id": "SGP1.raw.c98f85e5d9a51ce0cfec75454499460673c3ebea99b0f399e908caaaa0adbf19",
+     "vertex_labels": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "object_id_method": "fallback:as-supplied-serialization",
+   "object_stable_ids": [
+    "SGPO1F.4e241544e51772f662716a1631f659d0cf7130dd51af0c2ae6e2f5357389431e",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.5ba1783d5a95841f1c7670faa2f16e29f9aa9dce64526a1d563075c907a276ab",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9",
+    "SGPO1F.6226195dbb3248dde4f6466ec0668154d06fb4faf3097f72cfd6e9d796045ba9"
+   ],
+   "object_universe": [
+    1,
+    2,
+    4
+   ],
+   "patterns": [
+    {
+     "delta": 1,
+     "extent": [
+      1,
+      2,
+      4
+     ],
+     "support": 3
+    },
+    {
+     "delta": 2,
+     "extent": [
+      1,
+      4
+     ],
+     "support": 2
+    }
+   ],
+   "sha256": "184410183890a96a83a5711a21d9d50a88a96749c1bea8cb085306ed6205da8f"
+  }
+ ],
+ "graphs": [
+  {
+   "edges": [
+    [
+     0,
+     1,
+     "e"
+    ],
+    [
+     1,
+     2,
+     "e"
+    ]
+   ],
+   "vertex_labels": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "edges": [
+    [
+     0,
+     1,
+     "e"
+    ]
+   ],
+   "vertex_labels": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "edges": [
+    [
+     0,
+     1,
+     "e"
+    ]
+   ],
+   "vertex_labels": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "edges": [
+    [
+     0,
+     1,
+     "e"
+    ]
+   ],
+   "vertex_labels": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "edges": [
+    [
+     0,
+     1,
+     "e"
+    ]
+   ],
+   "vertex_labels": [
+    "A",
+    "B"
+   ]
+  }
+ ],
+ "made_by_engine": "452e3d38ef65daa886fe163da41b990ac4dddc049e0dfb4ac9ef5488ef478c33"
+}

@@ -1,0 +1,263 @@
+{
+ "Lazy": [
+  "ok",
+  "(True, ('make',), False)"
+ ],
+ "cap_reached_message absolute": [
+  "ok",
+  "'requested support 7 (absolute); mining population 40 (generic 40); resolved support 7; enumeration cap 100000 exceeded. The support is NOT silently adjusted: the engine either raises \u0394 above the requested value and continues, or applies the effective tie policy to an equal-\u0394 boundary tie (fail: the run stops; evict-all: every tied pattern is removed). Check effective \u0394 against requested \u0394 before comparing results.'"
+ ],
+ "cap_reached_message one": [
+  "ok",
+  "'requested support 1 (absolute); mining population 3 (three); resolved support 1; enumeration cap 100000 exceeded. The support is NOT silently adjusted: the engine either raises \u0394 above the requested value and continues, or applies the effective tie policy to an equal-\u0394 boundary tie (fail: the run stops; evict-all: every tied pattern is removed). Check effective \u0394 against requested \u0394 before comparing results.'"
+ ],
+ "cap_reached_message percent": [
+  "ok",
+  "'requested support 4.9134%; mining population 5075 (synthetic train); resolved support 250; enumeration cap 100000 exceeded. The support is NOT silently adjusted: the engine either raises \u0394 above the requested value and continues, or applies the effective tie policy to an equal-\u0394 boundary tie (fail: the run stops; evict-all: every tied pattern is removed). Check effective \u0394 against requested \u0394 before comparing results.'"
+ ],
+ "emit 0": [
+  "ok",
+  "[b'{', b'\"\"', b':', b'[', b']', b',', b'\"a\"', b':', b'\"x\\\\n\"', b',', b'\"b\"', b':', b'[', b'1', b',', b'2', b',', b'{', b'\"a\"', b':', b'false', b',', b'\"z\"', b':', b'true', b'}', b']', b',', b'\"\\xc3\\xa9\"', b':', b'[', b'1', b',', b'\"y\"', b',', b'{', b'\"k\"', b':', b'[', b']', b'}', b']', b'}']"
+ ],
+ "emit 1": [
+  "ok",
+  "[b'[', b'0', b',', b'18446744073709551616', b']']"
+ ],
+ "emit 2": [
+  "ok",
+  "[b'[', b'[', b']', b']']"
+ ],
+ "emit 3": [
+  "ok",
+  "[b'true']"
+ ],
+ "emit 4": [
+  "ok",
+  "[b'\"q\"']"
+ ],
+ "emit 5": [
+  "raise",
+  "InterchangeError",
+  "negative numbers are carried as strings in this format; -3 was passed as a number",
+  "[b'-3']"
+ ],
+ "emit 6": [
+  "raise",
+  "InterchangeError",
+  "negative numbers are carried as strings in this format; -2 was passed as a number",
+  "[b'[', b'1', b',', b'-2']"
+ ],
+ "emit 7": [
+  "raise",
+  "InterchangeError",
+  "value of type float cannot appear in a canonical interchange document",
+  "[]"
+ ],
+ "emit 8": [
+  "raise",
+  "InterchangeError",
+  "value of type NoneType cannot appear in a canonical interchange document",
+  "[b'{', b'\"k\"', b':']"
+ ],
+ "emit 9": [
+  "raise",
+  "InterchangeError",
+  "value of type bytes cannot appear in a canonical interchange document",
+  "[b'[']"
+ ],
+ "esc 0": [
+  "ok",
+  "b'\"abc\"'"
+ ],
+ "esc 1": [
+  "ok",
+  "b'\"a\\\\\"b\\\\\\\\c\\\\n\\\\t\\\\r\\\\u0001\\\\u0008\\\\u000c\\\\u001f\\x7f\"'"
+ ],
+ "esc 2": [
+  "ok",
+  "b'\"\\xc3\\xa9\\xe4\\xb8\\xad\"'"
+ ],
+ "esc 3": [
+  "ok",
+  "b'\"\"'"
+ ],
+ "esc 4": [
+  "ok",
+  "b'\"\\\\u0000\\xff\\\\\"\"'"
+ ],
+ "esc 5": [
+  "raise",
+  "TypeError",
+  "'int' object is not iterable"
+ ],
+ "fallback 0 raw GC1": [
+  "ok",
+  "'SGPO1F.6f54e6034f957b6dec92dab3eed5c4b978d06ef1ce54518a79667c4f47224b28'"
+ ],
+ "fallback 0 raw GC\u00e9": [
+  "ok",
+  "'SGPO1F.c5fd214fcb5e6a84a59020ed521a0d75df48d96cebc11b96d251c8d55128cde9'"
+ ],
+ "fallback 0 t\u00e9-1 GC1": [
+  "ok",
+  "'SGPO1F.21121bab48f7e4a6b0d2ace39019c9bb3114e5bf7cf0bc35f22d7e3d67907ac2'"
+ ],
+ "fallback 0 t\u00e9-1 GC\u00e9": [
+  "ok",
+  "'SGPO1F.a3f2b74a3e5c62af6efc061b8ec55f5a69971422b8b2dd1a2728df886f63f05b'"
+ ],
+ "fallback 1 raw GC1": [
+  "ok",
+  "'SGPO1F.d703b81b8daf3c45d5e2dc3dbde557d57b2cb62e11cb1e2be72d5b4ef7c579e1'"
+ ],
+ "fallback 1 raw GC\u00e9": [
+  "ok",
+  "'SGPO1F.cf42aa80b9ceaab9a55caad3f5e4597f9318896f49ceeb512224fcbe08e8f438'"
+ ],
+ "fallback 1 t\u00e9-1 GC1": [
+  "ok",
+  "'SGPO1F.337474238cfd73c611915f4b0764c13af7fd0d76efbc733917e4e9a08d2bba63'"
+ ],
+ "fallback 1 t\u00e9-1 GC\u00e9": [
+  "ok",
+  "'SGPO1F.11546dd029d55787a4259692f34aee9c546f0a4db4acf3aa30d89ca283bda302'"
+ ],
+ "fallback 2 raw GC1": [
+  "ok",
+  "'SGPO1F.fca3a76fb5fae8ad9efd0e4e7b4084b0fa500d82e99b2f2daedc69ccccb238a8'"
+ ],
+ "fallback 2 raw GC\u00e9": [
+  "ok",
+  "'SGPO1F.224bfaf10d0eabd73cbdf114d662118d798bd9e1f72784c26a918b8db5cd1ab6'"
+ ],
+ "fallback 2 t\u00e9-1 GC1": [
+  "ok",
+  "'SGPO1F.efc20163e44b9d28e1b657f4c66a53a070496db32cbca042133817e632c72be6'"
+ ],
+ "fallback 2 t\u00e9-1 GC\u00e9": [
+  "ok",
+  "'SGPO1F.14d5325bee2841ebf851ce4e95c3e15040c3545a58b1235a6155d088174ff951'"
+ ],
+ "fallback 3 raw GC1": [
+  "ok",
+  "'SGPO1F.88636c12009b6ba35e16ca7217326247a04d3ca315b59de1147a0b3e06b87fec'"
+ ],
+ "fallback 3 raw GC\u00e9": [
+  "ok",
+  "'SGPO1F.74bd6c26cdd62c2c165afff8cad6f6cd91c5ba46c953c4bd2de357e1cdb3b381'"
+ ],
+ "fallback 3 t\u00e9-1 GC1": [
+  "ok",
+  "'SGPO1F.bfa92d40d0182189f0544181b3ac4291dec5e7941ec8c8346d2a8cc1676c8a39'"
+ ],
+ "fallback 3 t\u00e9-1 GC\u00e9": [
+  "ok",
+  "'SGPO1F.1800770905536d30e3ccffebb080db5e01f9d00586764c9a6a984a579846bd3b'"
+ ],
+ "fallback 4 raw GC1": [
+  "ok",
+  "'SGPO1F.87716ef73734efab82e8da073d8fd59c67ad8f66e7d3bc22ba19663486e59ab9'"
+ ],
+ "fallback 4 raw GC\u00e9": [
+  "ok",
+  "'SGPO1F.7f5b0f3780c36ab1889e242e5e404e9f128a25dc7d33526fee20235f1c2b22d0'"
+ ],
+ "fallback 4 t\u00e9-1 GC1": [
+  "ok",
+  "'SGPO1F.60f3867da188c14c56a659172d570837b5a1e0f2b828c3b723e63efef5978246'"
+ ],
+ "fallback 4 t\u00e9-1 GC\u00e9": [
+  "ok",
+  "'SGPO1F.bc3fa4bfb76bf59e940cce649eb5307761f4613d31ce9d9908613c8ea56455f3'"
+ ],
+ "percent_interval_for 1 7": [
+  "ok",
+  "{'target_support': 1, 'population_size': 7, 'open_lower_bound_percent': '0', 'inclusive_upper_bound_percent': '14.28571428571428571428571429', 'note': 'any p with lower < p <= upper resolves to the target. Choose a value comfortably inside the interval rather than at the endpoint.'}"
+ ],
+ "percent_interval_for 250 5075": [
+  "ok",
+  "{'target_support': 250, 'population_size': 5075, 'open_lower_bound_percent': '4.906403940886699507389162562', 'inclusive_upper_bound_percent': '4.926108374384236453201970443', 'note': 'any p with lower < p <= upper resolves to the target. Choose a value comfortably inside the interval rather than at the endpoint.'}"
+ ],
+ "percent_interval_for 254 5080": [
+  "ok",
+  "{'target_support': 254, 'population_size': 5080, 'open_lower_bound_percent': '4.980314960629921259842519685', 'inclusive_upper_bound_percent': '5', 'note': 'any p with lower < p <= upper resolves to the target. Choose a value comfortably inside the interval rather than at the endpoint.'}"
+ ],
+ "percent_interval_for 3 3": [
+  "ok",
+  "{'target_support': 3, 'population_size': 3, 'open_lower_bound_percent': '66.66666666666666666666666667', 'inclusive_upper_bound_percent': '100', 'note': 'any p with lower < p <= upper resolves to the target. Choose a value comfortably inside the interval rather than at the endpoint.'}"
+ ],
+ "percent_interval_for 500 5075": [
+  "ok",
+  "{'target_support': 500, 'population_size': 5075, 'open_lower_bound_percent': '9.832512315270935960591133005', 'inclusive_upper_bound_percent': '9.852216748768472906403940887', 'note': 'any p with lower < p <= upper resolves to the target. Choose a value comfortably inside the interval rather than at the endpoint.'}"
+ ],
+ "read_json empty": [
+  "raise",
+  "GraphInputError",
+  "the graph population is empty: there is nothing to mine"
+ ],
+ "read_json generic_40": [
+  "ok",
+  "{'graphs': [{'vertex_labels': ['A', 'B', 'C', 'A', 'A'], 'edges': [(0, 1, 'x'), (0, 2, 'x'), (0, 3, 'y'), (0, 4, 'x'), (1, 4, 'x'), (3, 4, 'x')], 'object_id': 'generic_0'}, {'vertex_labels': ['C', 'C', 'B'], 'edges': [(0, 2, 'x'), (1, 2, 'x')], 'object_id': 'generic_1'}, {'vertex_labels': ['C', 'B', 'C'], 'edges': [(0, 1, 'x'), (0, 2, 'x'), (1, 2, 'y')], 'object_id': 'generic_2'}, {'vertex_labels': ['C', 'B', 'B', 'B', 'A', 'A'], 'edges': [(0, 1, 'y'), (0, 3, 'x'), (0, 4, 'x'), (1, 2, 'y'), (3, 4, 'x'), (3, 5, 'y')], 'object_id': 'generic_3'}, {'vertex_labels': ['B', 'C', 'B', 'C', 'B'], 'edges': [(0, 1, 'y'), (0, 2, 'y'), (0, 3, 'y'), (2, 3, 'y')], 'object_id': 'generic_4'}, {'vertex_labels': ['A', 'B', 'A'], 'edges': [(0, 1, 'y'), (1, 2, 'y')], 'object_id': 'generic_5'}, {'vertex_labels': ['B', 'C', 'B', 'A', 'A', 'A'], 'edges': [(0, 3, 'x'), (1, 3, 'y'), (1, 5, 'x'), (2, 5, 'x'), (4, 5, 'y')], 'object_id': 'generic_6'}, {'vertex_labels': ['C', 'C', 'C', 'C'], 'edges': [(0, 1, 'y'), (0, 3, 'x'), (1, 3, 'x')], 'object_id': 'generic_7'}, {'vertex_labels': ['B', 'C', 'A'], 'edges': [(0, 1, 'x'), (0, 2, 'x')], 'object_id': 'generic_8'}, {'vertex_labels': ['C', 'B', 'A', 'C'], 'edges': [(0, 3, 'x'), (1, 3, 'x'), (2, 3, 'y')], 'object_id': 'generic_9'}, {'vertex_labels': ['A', 'C', 'B', 'C'], 'edges': [(0, 3, 'y'), (1, 2, 'x'), (2, 3, 'x')], 'object_id': 'generic_10'}, {'vertex_labels': ['C', 'B', 'A', 'B', 'A'], 'edges': [(0, 4, 'y'), (1, 3, 'x'), (1, 4, 'x'), (2, 3, 'x'), (2, 4, 'x'), (3, 4, 'y')], 'object_id': 'generic_11'}, {'vertex_labels': ['B', 'C', 'B', 'B', 'A'], 'edges': [(0, 1, 'y'), (0, 2, 'x'), (0, 3, 'y'), (1, 2, 'x')], 'object_id': 'generic_12'}, {'vertex_labels': ['C', 'A', 'B', 'A', 'B', 'C'], 'edges': [(0, 3, 'x'), (1, 4, 'y'), (1, 5, 'y'), (2, 5, 'x')], 'object_id': 'generic_13'}, {'vertex_labels': ['A', 'A', 'C', 'C'], 'edges': [(0, 1, 'y'), (1, 3, 'x')], 'object_id': 'generic_14'}, {'vertex_labels': ['B', 'C', 'B', 'A', 'A'], 'edges': [(0, 1, 'x'), (0, 4, 'x'), (1, 4, 'y'), (2, 3, 'y')], 'object_id': 'generic_15'}, {'vertex_labels': ['C', 'C', 'C', 'C', 'B'], 'edges': [(0, 3, 'y'), (0, 4, 'x'), (1, 2, 'x')], 'object_id': 'generic_16'}, {'vertex_labels': ['C', 'B', 'B', 'C'], 'edges': [(0, 1, 'y'), (0, 2, 'x'), (0, 3, 'y'), (2, 3, 'x')], 'object_id': 'generic_17'}, {'vertex_labels': ['A', 'A', 'C', 'B', 'A', 'A'], 'edges': [(0, 1, 'y'), (1, 2, 'y'), (1, 3, 'y'), (2, 3, 'x'), (2, 5, 'x')], 'object_id': 'generic_18'}, {'vertex_labels': ['A', 'B', 'C', 'B', 'B'], 'edges': [(0, 1, 'y'), (0, 2, 'y'), (0, 3, 'y'), (1, 3, 'y'), (2, 4, 'x')], 'object_id': 'generic_19'}, {'vertex_labels': ['A', 'C', 'C', 'C', 'B', 'C'], 'edges': [(0, 2, 'x'), (0, 4, 'x'), (0, 5, 'y'), (1, 5, 'y')], 'object_id': 'generic_20'}, {'vertex_labels': ['A', 'B', 'C', 'B', 'B', 'C'], 'edges': [(0, 1, 'x'), (0, 4, 'x'), (2, 3, 'x'), (2, 5, 'x')], 'object_id': 'generic_21'}, {'vertex_labels': ['B', 'A', 'B', 'A', 'A'], 'edges': [(1, 3, 'x'), (1, 4, 'y'), (2, 4, 'x'), (3, 4, 'y')], 'object_id': 'generic_22'}, {'vertex_labels': ['B', 'A', 'C', 'C'], 'edges': [(0, 2, 'y'), (0, 3, 'x'), (1, 3, 'y')], 'object_id': 'generic_23'}, {'vertex_labels': ['C', 'A', 'C', 'B', 'A'], 'edges': [(0, 1, 'y'), (0, 3, 'y'), (1, 2, 'x'), (1, 4, 'y'), (2, 4, 'y')], 'object_id': 'generic_24'}, {'vertex_labels': ['B', 'B', 'A'], 'edges': [(0, 1, 'x'), (0, 2, 'x')], 'object_id': 'generic_25'}, {'vertex_labels': ['C', 'A', 'B', 'A', 'B', 'B'], 'edges': [(0, 1, 'x'), (0, 4, 'y'), (2, 3, 'x'), (2, 4, 'x'), (4, 5, 'x')], 'object_id': 'generic_26'}, {'vertex_labels': ['A', 'A', 'A', 'A'], 'edges': [(0, 2, 'x'), (0, 3, 'x'), (1, 3, 'x'), (2, 3, 'x')], 'object_id': 'generic_27'}, {'vertex_labels': ['C', 'C', 'B'], 'edges': [(0, 1, 'x'), (0, 2, 'x'), (1, 2, 'y')], 'object_id': 'generic_28'}, {'vertex_labels': ['A', 'B', 'C', 'B', 'A', 'C'], 'edges': [(0, 3, 'x'), (1, 4, 'y'), (1, 5, 'y'), (2, 3, 'x'), (2, 4, 'y'), (2, 5, 'x')], 'object_id': 'generic_29'}, {'vertex_labels': ['B', 'B', 'A', 'C', 'A', 'B'], 'edges': [(0, 1, 'x'), (0, 3, 'y'), (1, 4, 'y'), (2, 3, 'x')], 'object_id': 'generic_30'}, {'vertex_labels': ['A', 'C', 'C', 'C', 'B'], 'edges': [(0, 1, 'y'), (1, 2, 'y'), (3, 4, 'y')], 'object_id': 'generic_31'}, {'vertex_labels': ['B', 'B', 'B', 'B'], 'edges': [(0, 2, 'y'), (1, 2, 'x')], 'object_id': 'generic_32'}, {'vertex_labels': ['B', 'B', 'A', 'B', 'B'], 'edges': [(0, 2, 'y'), (0, 4, 'y'), (1, 4, 'y'), (2, 3, 'x')], 'object_id': 'generic_33'}, {'vertex_labels': ['C', 'C', 'A', 'C', 'A', 'A'], 'edges': [(0, 4, 'x'), (1, 3, 'y'), (1, 5, 'y'), (2, 5, 'y'), (3, 5, 'x')], 'object_id': 'generic_34'}, {'vertex_labels': ['C', 'C', 'B', 'A', 'A', 'C'], 'edges': [(0, 1, 'x'), (1, 4, 'x'), (2, 3, 'y')], 'object_id': 'generic_35'}, {'vertex_labels': ['C', 'A', 'B', 'A', 'B'], 'edges': [(1, 4, 'y'), (2, 3, 'y'), (2, 4, 'x'), (3, 4, 'y')], 'object_id': 'generic_36'}, {'vertex_labels': ['C', 'C', 'C', 'C'], 'edges': [(0, 1, 'x'), (1, 3, 'x')], 'object_id': 'generic_37'}, {'vertex_labels': ['A', 'B', 'C', 'B'], 'edges': [(0, 1, 'x'), (0, 2, 'y'), (0, 3, 'x'), (2, 3, 'y')], 'object_id': 'generic_38'}, {'vertex_labels': ['C', 'A', 'A'], 'edges': [(0, 1, 'y'), (0, 2, 'y')], 'object_id': 'generic_39'}], 'format': 'json', 'graph_contract_version': 'sgp-graph-input-1', 'object_identity': 'explicit ids supplied in the file', 'dataset_metadata': {'name': 'generic test fixture', 'note': 'synthetic; no domain meaning'}}"
+ ],
+ "read_json missing": [
+  "raise",
+  "GraphInputError",
+  "cannot open or read the JSON input file"
+ ],
+ "read_json no_list": [
+  "raise",
+  "GraphInputError",
+  "expected a 'graphs' list, or a top-level list of graphs"
+ ],
+ "read_json not_json": [
+  "raise",
+  "GraphInputError",
+  "not_json.json is not valid JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+ ],
+ "read_json not_utf8": [
+  "raise",
+  "GraphInputError",
+  "the JSON input file is not valid UTF-8"
+ ],
+ "read_json repeated_key": [
+  "raise",
+  "GraphInputError",
+  "the key 'id' appears more than once \u2014 graph at position 0"
+ ],
+ "read_json small": [
+  "ok",
+  "{'graphs': [{'vertex_labels': ['A', 'B'], 'edges': [(0, 1, 'x')], 'object_id': 'a'}, {'vertex_labels': ['\u00e9'], 'edges': [], 'object_id': '7'}], 'format': 'json', 'graph_contract_version': 'sgp-graph-input-1', 'object_identity': 'explicit ids supplied in the file', 'dataset_metadata': {'k': 'v'}}"
+ ],
+ "read_json top_level_list": [
+  "ok",
+  "{'graphs': [{'vertex_labels': ['A'], 'edges': [], 'object_id': 'g'}], 'format': 'json', 'graph_contract_version': 'sgp-graph-input-1', 'object_identity': 'explicit ids supplied in the file', 'dataset_metadata': None}"
+ ],
+ "read_json unknown_edge_key": [
+  "raise",
+  "GraphInputError",
+  "a key is not allowed here; the allowed keys are 'source', 'target', 'label' \u2014 graph at position 0, edge at position 0"
+ ],
+ "read_tve empty": [
+  "raise",
+  "GraphInputError",
+  "the graph population is empty: there is nothing to mine"
+ ],
+ "read_tve generic_40": [
+  "ok",
+  "{'graphs': [{'vertex_labels': ['0', '1', '2', '0', '0'], 'edges': [(0, 1, '0'), (0, 2, '0'), (0, 3, '1'), (0, 4, '0'), (1, 4, '0'), (3, 4, '0')], 'object_id': 'graph_0'}, {'vertex_labels': ['2', '2', '1'], 'edges': [(0, 2, '0'), (1, 2, '0')], 'object_id': 'graph_1'}, {'vertex_labels': ['2', '1', '2'], 'edges': [(0, 1, '0'), (0, 2, '0'), (1, 2, '1')], 'object_id': 'graph_2'}, {'vertex_labels': ['2', '1', '1', '1', '0', '0'], 'edges': [(0, 1, '1'), (0, 3, '0'), (0, 4, '0'), (1, 2, '1'), (3, 4, '0'), (3, 5, '1')], 'object_id': 'graph_3'}, {'vertex_labels': ['1', '2', '1', '2', '1'], 'edges': [(0, 1, '1'), (0, 2, '1'), (0, 3, '1'), (2, 3, '1')], 'object_id': 'graph_4'}, {'vertex_labels': ['0', '1', '0'], 'edges': [(0, 1, '1'), (1, 2, '1')], 'object_id': 'graph_5'}, {'vertex_labels': ['1', '2', '1', '0', '0', '0'], 'edges': [(0, 3, '0'), (1, 3, '1'), (1, 5, '0'), (2, 5, '0'), (4, 5, '1')], 'object_id': 'graph_6'}, {'vertex_labels': ['2', '2', '2', '2'], 'edges': [(0, 1, '1'), (0, 3, '0'), (1, 3, '0')], 'object_id': 'graph_7'}, {'vertex_labels': ['1', '2', '0'], 'edges': [(0, 1, '0'), (0, 2, '0')], 'object_id': 'graph_8'}, {'vertex_labels': ['2', '1', '0', '2'], 'edges': [(0, 3, '0'), (1, 3, '0'), (2, 3, '1')], 'object_id': 'graph_9'}, {'vertex_labels': ['0', '2', '1', '2'], 'edges': [(0, 3, '1'), (1, 2, '0'), (2, 3, '0')], 'object_id': 'graph_10'}, {'vertex_labels': ['2', '1', '0', '1', '0'], 'edges': [(0, 4, '1'), (1, 3, '0'), (1, 4, '0'), (2, 3, '0'), (2, 4, '0'), (3, 4, '1')], 'object_id': 'graph_11'}, {'vertex_labels': ['1', '2', '1', '1', '0'], 'edges': [(0, 1, '1'), (0, 2, '0'), (0, 3, '1'), (1, 2, '0')], 'object_id': 'graph_12'}, {'vertex_labels': ['2', '0', '1', '0', '1', '2'], 'edges': [(0, 3, '0'), (1, 4, '1'), (1, 5, '1'), (2, 5, '0')], 'object_id': 'graph_13'}, {'vertex_labels': ['0', '0', '2', '2'], 'edges': [(0, 1, '1'), (1, 3, '0')], 'object_id': 'graph_14'}, {'vertex_labels': ['1', '2', '1', '0', '0'], 'edges': [(0, 1, '0'), (0, 4, '0'), (1, 4, '1'), (2, 3, '1')], 'object_id': 'graph_15'}, {'vertex_labels': ['2', '2', '2', '2', '1'], 'edges': [(0, 3, '1'), (0, 4, '0'), (1, 2, '0')], 'object_id': 'graph_16'}, {'vertex_labels': ['2', '1', '1', '2'], 'edges': [(0, 1, '1'), (0, 2, '0'), (0, 3, '1'), (2, 3, '0')], 'object_id': 'graph_17'}, {'vertex_labels': ['0', '0', '2', '1', '0', '0'], 'edges': [(0, 1, '1'), (1, 2, '1'), (1, 3, '1'), (2, 3, '0'), (2, 5, '0')], 'object_id': 'graph_18'}, {'vertex_labels': ['0', '1', '2', '1', '1'], 'edges': [(0, 1, '1'), (0, 2, '1'), (0, 3, '1'), (1, 3, '1'), (2, 4, '0')], 'object_id': 'graph_19'}, {'vertex_labels': ['0', '2', '2', '2', '1', '2'], 'edges': [(0, 2, '0'), (0, 4, '0'), (0, 5, '1'), (1, 5, '1')], 'object_id': 'graph_20'}, {'vertex_labels': ['0', '1', '2', '1', '1', '2'], 'edges': [(0, 1, '0'), (0, 4, '0'), (2, 3, '0'), (2, 5, '0')], 'object_id': 'graph_21'}, {'vertex_labels': ['1', '0', '1', '0', '0'], 'edges': [(1, 3, '0'), (1, 4, '1'), (2, 4, '0'), (3, 4, '1')], 'object_id': 'graph_22'}, {'vertex_labels': ['1', '0', '2', '2'], 'edges': [(0, 2, '1'), (0, 3, '0'), (1, 3, '1')], 'object_id': 'graph_23'}, {'vertex_labels': ['2', '0', '2', '1', '0'], 'edges': [(0, 1, '1'), (0, 3, '1'), (1, 2, '0'), (1, 4, '1'), (2, 4, '1')], 'object_id': 'graph_24'}, {'vertex_labels': ['1', '1', '0'], 'edges': [(0, 1, '0'), (0, 2, '0')], 'object_id': 'graph_25'}, {'vertex_labels': ['2', '0', '1', '0', '1', '1'], 'edges': [(0, 1, '0'), (0, 4, '1'), (2, 3, '0'), (2, 4, '0'), (4, 5, '0')], 'object_id': 'graph_26'}, {'vertex_labels': ['0', '0', '0', '0'], 'edges': [(0, 2, '0'), (0, 3, '0'), (1, 3, '0'), (2, 3, '0')], 'object_id': 'graph_27'}, {'vertex_labels': ['2', '2', '1'], 'edges': [(0, 1, '0'), (0, 2, '0'), (1, 2, '1')], 'object_id': 'graph_28'}, {'vertex_labels': ['0', '1', '2', '1', '0', '2'], 'edges': [(0, 3, '0'), (1, 4, '1'), (1, 5, '1'), (2, 3, '0'), (2, 4, '1'), (2, 5, '0')], 'object_id': 'graph_29'}, {'vertex_labels': ['1', '1', '0', '2', '0', '1'], 'edges': [(0, 1, '0'), (0, 3, '1'), (1, 4, '1'), (2, 3, '0')], 'object_id': 'graph_30'}, {'vertex_labels': ['0', '2', '2', '2', '1'], 'edges': [(0, 1, '1'), (1, 2, '1'), (3, 4, '1')], 'object_id': 'graph_31'}, {'vertex_labels': ['1', '1', '1', '1'], 'edges': [(0, 2, '1'), (1, 2, '0')], 'object_id': 'graph_32'}, {'vertex_labels': ['1', '1', '0', '1', '1'], 'edges': [(0, 2, '1'), (0, 4, '1'), (1, 4, '1'), (2, 3, '0')], 'object_id': 'graph_33'}, {'vertex_labels': ['2', '2', '0', '2', '0', '0'], 'edges': [(0, 4, '0'), (1, 3, '1'), (1, 5, '1'), (2, 5, '1'), (3, 5, '0')], 'object_id': 'graph_34'}, {'vertex_labels': ['2', '2', '1', '0', '0', '2'], 'edges': [(0, 1, '0'), (1, 4, '0'), (2, 3, '1')], 'object_id': 'graph_35'}, {'vertex_labels': ['2', '0', '1', '0', '1'], 'edges': [(1, 4, '1'), (2, 3, '1'), (2, 4, '0'), (3, 4, '1')], 'object_id': 'graph_36'}, {'vertex_labels': ['2', '2', '2', '2'], 'edges': [(0, 1, '0'), (1, 3, '0')], 'object_id': 'graph_37'}, {'vertex_labels': ['0', '1', '2', '1'], 'edges': [(0, 1, '0'), (0, 2, '1'), (0, 3, '0'), (2, 3, '1')], 'object_id': 'graph_38'}, {'vertex_labels': ['2', '0', '0'], 'edges': [(0, 1, '1'), (0, 2, '1')], 'object_id': 'graph_39'}], 'format': 'tve', 'graph_contract_version': 'sgp-graph-input-1', 'object_identity': 'positional: .tve carries no graph identifier, so extents are reported as graph_0, graph_1, \u2026 in file order. Use JSON if meaningful extents are needed.', 'dataset_metadata': None}"
+ ],
+ "read_tve missing": [
+  "raise",
+  "GraphInputError",
+  "missing.tve could not be read as a t/v/e (.tve) file: cannot open FOLDER/missing.tve"
+ ],
+ "read_tve no_vertex": [
+  "raise",
+  "GraphInputError",
+  "a graph has no vertices; every graph needs at least one vertex \u2014 graph at position 0"
+ ],
+ "read_tve small": [
+  "ok",
+  "{'graphs': [{'vertex_labels': ['A', 'B'], 'edges': [(0, 1, 'x')], 'object_id': 'graph_0'}, {'vertex_labels': ['C'], 'edges': [], 'object_id': 'graph_1'}], 'format': 'tve', 'graph_contract_version': 'sgp-graph-input-1', 'object_identity': 'positional: .tve carries no graph identifier, so extents are reported as graph_0, graph_1, \u2026 in file order. Use JSON if meaningful extents are needed.', 'dataset_metadata': None}"
+ ]
+}
