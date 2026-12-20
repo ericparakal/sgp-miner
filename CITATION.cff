@@ -1,0 +1,30 @@
+# CITATION.cff for SGP-Miner 1.0.0 (Citation File Format 1.2.0).
+# The two commented-out lines below are placeholders for values that exist only after publication; they are activated and filled when the values are known.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "SGP-Miner"
+version: "1.0.0"
+type: software
+authors:
+  - family-names: "Parakal"
+    given-names: "Eric George"
+    orcid: "https://orcid.org/0000-0002-2059-1608"
+license: Apache-2.0
+repository-code: "https://github.com/ericparakal/sgp-miner"
+# [TO BE FILLED AFTER PUBLICATION] date-released: "YYYY-MM-DD"
+# [TO BE FILLED AFTER PUBLICATION] doi: "10.5281/zenodo.NUMBER"
+abstract: >-
+  SGP-Miner is a standalone, domain-independent scientific software instrument
+  for frequent graph-pattern mining and Formal Concept Analysis. It combines a
+  C++ computational engine with Python and command-line interfaces to discover
+  recurring graph structures, identify Δ-stable formal concepts and
+  characterize their partial order. See docs/ATTRIBUTION.md in the package for
+  the scientific foundations and references.
+keywords:
+  - graph mining
+  - pattern mining
+  - formal concept analysis
+  - pattern structures
+  - concept stability
+  - labelled graphs
+  - scientific software
